@@ -1,0 +1,22 @@
+{
+  "profile": "production",
+  "batch_size": 50000,
+  "calibration_batches": 100,
+  "initial_batches": 100,
+  "dt": 0.002,
+  "V0": 1e-10,
+  "beta": 5.0,
+  "phi0": 5.5,
+  "B0": 0.01,
+  "master_seed": 2026102505,
+  "engine_hash": "0d7a02f6371c83c0e89219d4d7c3550267e17991fab82cc61097abe4db21e8b7",
+  "estimand": "separately ensemble-centered nonlinear fixed-N proxy; common independent white sigma; two-sided tails",
+  "alpha": 0.05,
+  "relative_precision": 0.2,
+  "looks": [
+    100,
+    400,
+    800
+  ],
+  "campaign_id": "fd3036531513de8280d0a8d054f105e9c72139f2b3f06cc8dd176ef53dddd4c1"
+}

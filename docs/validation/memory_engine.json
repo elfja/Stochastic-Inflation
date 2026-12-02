@@ -1,0 +1,12 @@
+{
+  "semigroup_error": 1.1102230246251565e-16,
+  "restart_bitwise": true,
+  "variance_relative_error": 0.011183364499474324,
+  "white_FPT_survival_error": 0.02075902451831424,
+  "white_FPT_survival_error_fine": 0.006842357851647551,
+  "fpt_restart_bitwise": true,
+  "censoring_checked": true,
+  "plateau_Tdet": 62.481641634786996,
+  "plateau_match_alpha_tau1": 0.976919475115175,
+  "white_limit_match_alpha": 0.9999769329702427
+}

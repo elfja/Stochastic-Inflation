@@ -1,0 +1,10 @@
+{
+  "free_kernel_integrals": true,
+  "OU_joint_increment_covariance": true,
+  "damped_linear_stationary": true,
+  "censoring": true,
+  "restart_bitwise_OU": true,
+  "stale_config_rejected": true,
+  "restart_bitwise_MD": true,
+  "first_passage_event_and_censored_paths": true
+}

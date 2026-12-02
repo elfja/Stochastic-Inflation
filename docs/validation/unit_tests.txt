@@ -1,0 +1,14 @@
+test_administrative_censoring (test_release.NumericalChecks.test_administrative_censoring) ... ok
+test_exact_linear_semigroup (test_release.NumericalChecks.test_exact_linear_semigroup) ... ok
+test_exact_ou_integral_moments (test_release.NumericalChecks.test_exact_ou_integral_moments) ... ok
+test_md_discrete_normalization (test_release.NumericalChecks.test_md_discrete_normalization) ... ok
+test_plateau_derivative (test_release.NumericalChecks.test_plateau_derivative) ... ok
+test_restart_preserves_first_passage (test_release.NumericalChecks.test_restart_preserves_first_passage) ... ok
+test_stationary_linear_variance (test_release.NumericalChecks.test_stationary_linear_variance) ... ok
+test_frozen_engine_bytes (test_release.ProvenanceChecks.test_frozen_engine_bytes) ... ok
+test_paper_fingerprints_and_tail_identity (test_release.ProvenanceChecks.test_paper_fingerprints_and_tail_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.027s
+
+OK

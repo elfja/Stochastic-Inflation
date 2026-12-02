@@ -1,0 +1,9 @@
+{
+  "proxy_integral_error": 5.551115123125783e-17,
+  "zero_hits_have_positive_upper_bound": true,
+  "restart_bitwise": true,
+  "disjoint_seed_entropy": true,
+  "pooled_strict_tail_counts": true,
+  "pooled_calibration_moments": true,
+  "extension_skips_complete_batches": true
+}

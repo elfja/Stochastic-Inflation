@@ -1,0 +1,81 @@
+{
+  "release_version": "1.0.0",
+  "validation_date": "2026-12-02",
+  "environments": {
+    "pinned": {
+      "python": "3.12.16",
+      "numpy": "1.26.4",
+      "scipy": "1.12.0",
+      "matplotlib": "3.8.4",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+    },
+    "additional": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+    }
+  },
+  "unit_tests": {
+    "number": 9,
+    "pinned_passed": true,
+    "additional_stack_passed": true
+  },
+  "provenance": {
+    "job_fingerprints_matched": 692,
+    "tail_campaign_identities_matched": 3,
+    "paper_campaigns_prepared": 8,
+    "inventory_campaigns": 15
+  },
+  "workflows": {
+    "quickstart_pinned": true,
+    "quickstart_additional_stack": true,
+    "original_size_A_job_0_fingerprint_matched": true,
+    "full_small_tail_workflow": true,
+    "reference_replot_figures_5_6_7": true,
+    "fixed_replot_14_small_cases": true,
+    "memory_replot_small_outputs": true
+  },
+  "numerical_checks": {
+    "fixed": {
+      "free_kernel_integrals": true,
+      "OU_joint_increment_covariance": true,
+      "damped_linear_stationary": true,
+      "censoring": true,
+      "restart_bitwise_OU": true,
+      "stale_config_rejected": true,
+      "restart_bitwise_MD": true,
+      "first_passage_event_and_censored_paths": true
+    },
+    "memory": {
+      "semigroup_error": 1.1102230246251565e-16,
+      "restart_bitwise": true,
+      "variance_relative_error": 0.011183364499474324,
+      "white_FPT_survival_error": 0.02075902451831424,
+      "white_FPT_survival_error_fine": 0.006842357851647551,
+      "fpt_restart_bitwise": true,
+      "censoring_checked": true,
+      "plateau_Tdet": 62.481641634786996,
+      "plateau_match_alpha_tau1": 0.976919475115175,
+      "white_limit_match_alpha": 0.9999769329702427
+    },
+    "tails": {
+      "proxy_integral_error": 5.551115123125783e-17,
+      "zero_hits_have_positive_upper_bound": true,
+      "restart_bitwise": true,
+      "disjoint_seed_entropy": true,
+      "pooled_strict_tail_counts": true,
+      "pooled_calibration_moments": true,
+      "extension_skips_complete_batches": true
+    }
+  },
+  "not_performed": [
+    "Full production Monte Carlo replay",
+    "Slurm cluster submission",
+    "Windows execution",
+    "Live GitHub Actions run"
+  ],
+  "raw_production_trajectories_included": false,
+  "license": "CC-BY-4.0"
+}

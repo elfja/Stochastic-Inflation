@@ -1,0 +1,67 @@
+{
+  "late_time_01": {
+    "kind": "fixed",
+    "engine": "engines/fixed_memory",
+    "config_directory": "configs/paper/late_time_01",
+    "manifest_sha256": "5e056f05756066ab853c5683e1c0c4d29d14d396a9f9ddfcc1edb85f0c24770e",
+    "jobs": 60
+  },
+  "paper_highstat_01": {
+    "kind": "fixed",
+    "engine": "engines/fixed_memory",
+    "config_directory": "configs/paper/paper_highstat_01",
+    "manifest_sha256": "91b6d9730bb12e522439d81fc9a20a765a24d3af4672ea0cc898110b712d4497",
+    "jobs": 110
+  },
+  "v6_A_finer_01": {
+    "kind": "memory",
+    "engine": "engines/fixed_memory",
+    "config_directory": "configs/paper/v6_A_finer_01",
+    "manifest_sha256": "7becdcc2387e4607ea25c01bf79beb56bcc5c7d93d3021cd031b0bb95a023180",
+    "jobs": 216
+  },
+  "v6_A_pilot_01": {
+    "kind": "memory",
+    "engine": "engines/fixed_memory",
+    "config_directory": "configs/paper/v6_A_pilot_01",
+    "manifest_sha256": "5116323e2a3f95d37fcd27c4648f7729e3f7847ed8644dbf7b4bc68a710dff41",
+    "jobs": 216
+  },
+  "v6_B_pilot_01": {
+    "kind": "memory",
+    "engine": "engines/fixed_memory",
+    "config_directory": "configs/paper/v6_B_pilot_01",
+    "manifest_sha256": "b0103f448f27f8f87bd6def6d3694cbe5bf456d6a8d7c3ebfeed912f3b3ae2df",
+    "jobs": 90
+  },
+  "fig5_tails_01": {
+    "kind": "tails",
+    "engine": "engines/tails",
+    "config_directory": "configs/paper/fig5_tails_01",
+    "campaign_sha256": "4c917722562d76d3bbc0ada1f8502fff72d4abcd26bb04df7fed06e5de07bc48",
+    "campaign_id": "fd3036531513de8280d0a8d054f105e9c72139f2b3f06cc8dd176ef53dddd4c1",
+    "engine_hash": "0d7a02f6371c83c0e89219d4d7c3550267e17991fab82cc61097abe4db21e8b7",
+    "stage": "n800-400-400-400-400-800",
+    "tasks": 900
+  },
+  "fig5_tails_dt0005_01": {
+    "kind": "tails",
+    "engine": "engines/tails",
+    "config_directory": "configs/paper/fig5_tails_dt0005_01",
+    "campaign_sha256": "25b087e0e1a673b464a95d6ed351ff9714350c3238418e267dd47a91e6eb8950",
+    "campaign_id": "0d104f1405199aed741f09a6db2267e1137ecbf1845a03322a24b893e4a23e9b",
+    "engine_hash": "0d7a02f6371c83c0e89219d4d7c3550267e17991fab82cc61097abe4db21e8b7",
+    "stage": "n800-100-100-100-800-800",
+    "tasks": 900
+  },
+  "fig5_tails_dt001_01": {
+    "kind": "tails",
+    "engine": "engines/tails",
+    "config_directory": "configs/paper/fig5_tails_dt001_01",
+    "campaign_sha256": "9fce4b2158e77b747b5abbe04feeb5edbafa789e4cebbe253ef978e5fdb6b841",
+    "campaign_id": "6150df4af6b5395fd9d51211f570d483a77be33bc7759e7980f4f9f8d7feb785",
+    "engine_hash": "0d7a02f6371c83c0e89219d4d7c3550267e17991fab82cc61097abe4db21e8b7",
+    "stage": "n800-100-100-100-800-800",
+    "tasks": 900
+  }
+}

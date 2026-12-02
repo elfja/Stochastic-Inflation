@@ -1,0 +1,39 @@
+{
+  "extend": false,
+  "targets": {
+    "0": 800,
+    "1": 100,
+    "2": 100,
+    "3": 100,
+    "4": 800,
+    "5": 800
+  },
+  "reasons": [
+    {
+      "tau": 0.05,
+      "N": [
+        6
+      ],
+      "current_samples": 5000000
+    },
+    {
+      "tau": 0.1,
+      "N": [
+        6
+      ],
+      "current_samples": 5000000
+    },
+    {
+      "tau": 0.2,
+      "N": [
+        6,
+        10
+      ],
+      "current_samples": 5000000
+    }
+  ],
+  "criterion": "q4 at N6 and N10: look-adjusted relative halfwidth <= target and >=50 colored hits",
+  "target_relative_halfwidth": 0.2,
+  "cap_reached": true,
+  "early_N2": "report bounds if insufficient; not an automatic billion-path target"
+}
