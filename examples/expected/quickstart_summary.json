@@ -1,0 +1,31 @@
+{
+  "example_only": true,
+  "paper_statistics_reproduced": false,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "matplotlib": "3.8.4",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "samples_per_case": 1024,
+  "seed": 12345,
+  "variance_comparison": [
+    {
+      "control": "colored",
+      "variance": 0.2969995647579619,
+      "exact_variance": 0.26997990842560465
+    },
+    {
+      "control": "white_equal",
+      "variance": 0.5241062596690349,
+      "exact_variance": 0.5199968050095762
+    },
+    {
+      "control": "white_matched",
+      "variance": 0.2721320963666144,
+      "exact_variance": 0.2699983410626647
+    }
+  ],
+  "elapsed_seconds": 0.9931312789999538
+}

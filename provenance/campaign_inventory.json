@@ -1,0 +1,197 @@
+[
+  {
+    "name": "paper_completion_01",
+    "kind": "v4_v5",
+    "used_for_paper": false,
+    "cases_or_batches": 30,
+    "completion_markers": 30,
+    "dt_values": [
+      0.002
+    ],
+    "samples_values": [
+      2000
+    ]
+  },
+  {
+    "name": "pilot_01",
+    "kind": "v4_v5",
+    "used_for_paper": false,
+    "cases_or_batches": 84,
+    "completion_markers": 84,
+    "dt_values": [
+      0.001,
+      0.002
+    ],
+    "samples_values": [
+      2000
+    ]
+  },
+  {
+    "name": "smoke_02",
+    "kind": "v4_v5",
+    "used_for_paper": false,
+    "cases_or_batches": 6,
+    "completion_markers": 6,
+    "dt_values": [
+      0.002
+    ],
+    "samples_values": [
+      256
+    ]
+  },
+  {
+    "name": "fpt_v5_01",
+    "kind": "v4_v5",
+    "used_for_paper": false,
+    "cases_or_batches": 40,
+    "completion_markers": 40,
+    "dt_values": [
+      0.001,
+      0.002
+    ],
+    "samples_values": [
+      20000
+    ]
+  },
+  {
+    "name": "late_time_01",
+    "kind": "v4_v5",
+    "used_for_paper": true,
+    "cases_or_batches": 60,
+    "completion_markers": 60,
+    "dt_values": [
+      0.001,
+      0.002
+    ],
+    "samples_values": [
+      20000
+    ]
+  },
+  {
+    "name": "paper_highstat_01",
+    "kind": "v4_v5",
+    "used_for_paper": true,
+    "cases_or_batches": 110,
+    "completion_markers": 110,
+    "dt_values": [
+      0.002
+    ],
+    "samples_values": [
+      20000
+    ]
+  },
+  {
+    "name": "v5_smoke_01",
+    "kind": "v4_v5",
+    "used_for_paper": false,
+    "cases_or_batches": 16,
+    "completion_markers": 16,
+    "dt_values": [
+      0.002,
+      0.02
+    ],
+    "samples_values": [
+      64
+    ]
+  },
+  {
+    "name": "v6_A_finer_01",
+    "kind": "v6_memory",
+    "used_for_paper": true,
+    "cases_or_batches": 216,
+    "completion_markers": 216,
+    "dt_values": [
+      0.000125,
+      0.00025
+    ],
+    "samples_values": [
+      2000
+    ]
+  },
+  {
+    "name": "v6_A_pilot_01",
+    "kind": "v6_memory",
+    "used_for_paper": true,
+    "cases_or_batches": 216,
+    "completion_markers": 216,
+    "dt_values": [
+      0.0005,
+      0.001
+    ],
+    "samples_values": [
+      2000
+    ]
+  },
+  {
+    "name": "v6_B_pilot_01",
+    "kind": "v6_memory",
+    "used_for_paper": true,
+    "cases_or_batches": 90,
+    "completion_markers": 90,
+    "dt_values": [
+      0.005,
+      0.01
+    ],
+    "samples_values": [
+      2000
+    ]
+  },
+  {
+    "name": "v6_smoke_01",
+    "kind": "v6_memory",
+    "used_for_paper": false,
+    "cases_or_batches": 30,
+    "completion_markers": 30,
+    "dt_values": [
+      0.01,
+      0.02
+    ],
+    "samples_values": [
+      128
+    ]
+  },
+  {
+    "name": "fig5_tails_01",
+    "kind": "tails",
+    "used_for_paper": true,
+    "cases_or_batches": 3300,
+    "completion_markers": 3300,
+    "dt_values": [
+      0.002
+    ],
+    "samples_values": []
+  },
+  {
+    "name": "fig5_tails_dt0005_01",
+    "kind": "tails",
+    "used_for_paper": true,
+    "cases_or_batches": 2800,
+    "completion_markers": 2800,
+    "dt_values": [
+      0.0005
+    ],
+    "samples_values": []
+  },
+  {
+    "name": "fig5_tails_dt001_01",
+    "kind": "tails",
+    "used_for_paper": true,
+    "cases_or_batches": 2800,
+    "completion_markers": 2800,
+    "dt_values": [
+      0.001
+    ],
+    "samples_values": []
+  },
+  {
+    "name": "tail_smoke_01",
+    "kind": "tails",
+    "used_for_paper": false,
+    "cases_or_batches": 28,
+    "completion_markers": 28,
+    "dt_values": [
+      0.02
+    ],
+    "samples_values": []
+  }
+]

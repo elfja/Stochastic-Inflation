@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the associated article when using these simulations."
+type: software
+title: "Stochastic inflation: finite-memory simulations and reproduction package"
+version: 1.0.0
+date-released: 2026-12-02
+authors:
+  - family-names: Anderson
+    given-names: Johan
+	Details given in paper J. Anderson, 
+	"Finite-Time Accumulation and First-Passage Effects of Colored Noise in Stochastic Inflation",
+	Submitted to Classical and Quantum Gravity 2026.
+license: CC-BY-4.0
+keywords:
+  - stochastic inflation
+  - colored noise
+  - Ornstein-Uhlenbeck process
+  - first passage
+  - reproducible research
+abstract: >-
+  Reproduction package for fixed-time distributions, pooled tails, and
+  augmented-state first-passage simulations with an independent white
+  vacuum noise and a finite-memory additive source. Includes frozen
+  numerical engines, archived campaign configurations, reference statistics,
+  a short demonstration, and numerical validation.

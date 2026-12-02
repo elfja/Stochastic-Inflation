@@ -1,0 +1,3462 @@
+[
+  {
+    "campaign": "late_time_01",
+    "job": 0,
+    "expected_fingerprint": "1c18b890c33c385209bbb63d5ff559c22f898e982db64722119ceff904d33067"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 1,
+    "expected_fingerprint": "3a5a792dca4519ea5a22cd63305d8a5c80ee104879cb7f463421d81fd446a96c"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 2,
+    "expected_fingerprint": "14c3764ea1ffe35c0749af64ed1830bb5c2d1c96d57f25425f689076b4ad9577"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 3,
+    "expected_fingerprint": "b1e71e72953c4e1072ce8499fed5f6dee8d81e1dcaec08f5e6d7b8731adb465f"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 4,
+    "expected_fingerprint": "b3effc23b07ef9fb71b544980ac7166e0b9289a42478fe658523dfde304a5228"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 5,
+    "expected_fingerprint": "dbc7a1ebf9bfbe7fd653cf610cb6d4225c7e7b56e3030df6d154d28bd231d438"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 6,
+    "expected_fingerprint": "8c63dab3d88649023ad41b93fb1ff6b95b2378d2ab979019cd325074f83e319a"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 7,
+    "expected_fingerprint": "2eeca41d62b9bf60163e0fa5fe7ca3bedd65931ee551168332f24afe03171cc1"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 8,
+    "expected_fingerprint": "1bc4ea0b1ea5b3c1619528a826e126add616d1ab777d2bba41cd029b38a11ec2"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 9,
+    "expected_fingerprint": "2e7372ba202fc85c42013aad4389fc487b766100824b8e5a6afab52f15128f3e"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 10,
+    "expected_fingerprint": "2029aa757c8a5c88bf2fc49e178e27c9e214d5d2d9ee05f832ad69d4c15c34a2"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 11,
+    "expected_fingerprint": "c01076c25b6eb889d9a18d2b9478891fba0195351e8c24c79150a04391433f48"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 12,
+    "expected_fingerprint": "0b2a9ef78102b1152d9b1144f17a2bb4b4f2bd8dc20e29ca019ebba77017a901"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 13,
+    "expected_fingerprint": "d6b067b4a9e8723cca0a4ad1835a4ad374f926222428353d4f2a5554b78201d7"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 14,
+    "expected_fingerprint": "2e4a77a79e3605cbc2bf774785aac1aea5d05400d66d3f80ae080b4408e29b48"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 15,
+    "expected_fingerprint": "91ee0d93f6952eb7f97feaccde9d7c7749d4b6dbb86e036ff39a6ddc52d433d3"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 16,
+    "expected_fingerprint": "b96d84d1fff52934b06fc2408d972b3baff81a3fd2217684ff71bd15bebaff64"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 17,
+    "expected_fingerprint": "0c9d467fb98fd23d2ec910eda74c745eb04d7585dba8542ba1985276f63fcbe9"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 18,
+    "expected_fingerprint": "2f43387ac2cdab6c1f2c87434567d83f2e177fd0752208fc8a190226cb5094d5"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 19,
+    "expected_fingerprint": "09b984d3e7012eb01d2082b661a0f27e1ecb03cec979c85e2cbce058d7a0f255"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 20,
+    "expected_fingerprint": "04d6fb61848ec158467e9b773c50442a549d696959736d680206c282dd905a21"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 21,
+    "expected_fingerprint": "1253a915265b62ada028d4b7b239ba85de27f6344b40497f0658472a10b3cb34"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 22,
+    "expected_fingerprint": "1b39239f64e5ebff534eacde4f9e56d7358f27974d0c984337f8d74db12621b6"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 23,
+    "expected_fingerprint": "d8c5c7bec3ac771be8e69c78eb526356ea8e3840b91f25b182d3b5779410cfcf"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 24,
+    "expected_fingerprint": "e7c529ae532876d1c7f4be4bbe70cfdb77837a8a9c48a8a067e82c1a617c6b9a"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 25,
+    "expected_fingerprint": "3342d20abcbb3a49b4cc1d4dd915f14cec671100583ed80c2bcc80379903df0f"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 26,
+    "expected_fingerprint": "5760de4aa52ec2c8e8af2af1d5e20e625dec3d67ec4d8c08208530d62bf11942"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 27,
+    "expected_fingerprint": "da627611c6a0e817370d2dc2d150d0551b79973d5cf7a94f77ee8c0a0dca3d07"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 28,
+    "expected_fingerprint": "1fbb87768a44d3fe4a93378b553f6433ae3176e22f55a86dc313c0accd3790b7"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 29,
+    "expected_fingerprint": "c27a446676a4efaa07f2e4fbebf03113b700a199233b0b3f1a92bf5b69095728"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 30,
+    "expected_fingerprint": "dc0f3d37af29a98d1aa9ea3d9c2fbf61bfbd74508a844c4d6a989fdf718d228b"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 31,
+    "expected_fingerprint": "83363ad2c5572f0ff3649217c75381b4aefec77d5af28ff62c12213b9bc2a1f4"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 32,
+    "expected_fingerprint": "163b6906835de2f2048ce872b90bdcd1bf3885a39d57484337656ffcec3b07f9"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 33,
+    "expected_fingerprint": "b7573bc0d10883ad148611056ab5b43885924468d87ed0e14a9fe7a626701e61"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 34,
+    "expected_fingerprint": "59ae4f6b48d96cfe6aa99b40672a1e639b5206ab18ec4f94a5e81ead3ba4117a"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 35,
+    "expected_fingerprint": "d7d661b2fbbb071cb9ab95c31ea02e62f22c43e138c24ecaf4b9ed2fb5c94702"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 36,
+    "expected_fingerprint": "ded229a2b0910ab86bc927caa1c6de79377a429726a867dbc5d16e9a51294831"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 37,
+    "expected_fingerprint": "6cde66ba9b2362d0deab21bdc4788b0760799edc0795107a35a3fa567f3ed2d0"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 38,
+    "expected_fingerprint": "409590fbd2bf3e92ca9828fafebecfbb31636fd04c3d51e6983068bd75cb59f4"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 39,
+    "expected_fingerprint": "ba321d830f8783069d7d268fff87f5f35ef1f35676c6e3333ba26a02bc5067df"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 40,
+    "expected_fingerprint": "77af78e15175b55142b5f504ce95367aa538bc92f09b49188dfd182d0db2d109"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 41,
+    "expected_fingerprint": "6723c9a5f9990529c1ba5b79982f4186533cf4cba017b1948393e797d4980a75"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 42,
+    "expected_fingerprint": "ee3d13c2cb287863c07d4e2d340fae5d6302c8e9886d7fc493c70aa3aa384c55"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 43,
+    "expected_fingerprint": "9894addc0132342e01979507704b93d375d799e02dc03bd466fb6cbb051aff21"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 44,
+    "expected_fingerprint": "60313dfa86736bbafebc27359076eb55e118498472876c91eceb1459b36293c4"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 45,
+    "expected_fingerprint": "1bce2925751f74a362637eaece7d04f2461fc02e1f0122ad74894400b7f0ab5b"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 46,
+    "expected_fingerprint": "633ca23d91e5f3bc6caeff68f361d275d89fb352ce075da703460bafca6c73b4"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 47,
+    "expected_fingerprint": "936f275f03beb4b401626c72f48328be95e52280365c0469506b8f8ce214f947"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 48,
+    "expected_fingerprint": "adb1471027b720c23360b18a1e86a2e24eb1c514aac8e0a22bf38400dcd8e0ae"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 49,
+    "expected_fingerprint": "cef6eacfaa93b4fd8e5d1ecd527fd050f8654492be1a9f235981105464999172"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 50,
+    "expected_fingerprint": "dffa99c4c83c4c9c3aee0aeb076edc4d92e37d1fe0d7e45603220e97a936b1e0"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 51,
+    "expected_fingerprint": "732d8a865b6074e27eb18d9493d497d0a1025e92bd32ab3f5c2f9e392a719032"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 52,
+    "expected_fingerprint": "fb432b974b7c8d3c7cef250a2228691b2ca70ec3539285f7ad44407dfa6a6d5b"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 53,
+    "expected_fingerprint": "935d4bb6cf26876b999c7d4486fe3f4c6eda2cd577961c01e73acdf0633bbfde"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 54,
+    "expected_fingerprint": "8b9feccd64fd7a011cc4dafca8ec8ee5e4dea6c702dbe8fc7c59ca5e694b6c8c"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 55,
+    "expected_fingerprint": "a40112a0c9b7a386ed1137357ae1f4dbad701a85f883b180151d23c06d035727"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 56,
+    "expected_fingerprint": "2b4960bb937f8d4c9f0edae596d56cbdb581fb5bea69ec0cd1acb63b1809559f"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 57,
+    "expected_fingerprint": "378b0606a5584c33fd8f2f6cb3da7f1becd58c7bc440a625f97547a9caf91600"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 58,
+    "expected_fingerprint": "2d0a2c772a809fc512adeb8b516376ce779deaab4665af34243ace04d58f293d"
+  },
+  {
+    "campaign": "late_time_01",
+    "job": 59,
+    "expected_fingerprint": "21aa761ca92e76962f33a7d5d2a910c0372203fb51bfc72138b30924b0a85ef5"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 0,
+    "expected_fingerprint": "018d4fa7c19b3e779263a1ef41dba9a7669ede13d43e9e7296f7cca8344ca39b"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 1,
+    "expected_fingerprint": "d2db9ca0620ca1fb1b7065a40a0049cfc82db50a84f45a185186393d33ca36e8"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 2,
+    "expected_fingerprint": "067ab046f458bb5841ec241c48e15b9f307db37dbf069934b985573654ab7e4d"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 3,
+    "expected_fingerprint": "257677f6d14ac46ce296878b2bc5893f63d1a1970b45939f97f942c49a17c56c"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 4,
+    "expected_fingerprint": "a845921ffff71a0db3db4303e7b2e4252a84063f9b04ac48ef5f757c00b44400"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 5,
+    "expected_fingerprint": "e1f357d12d3cb387bb07a217fa3e34c292523f0a7a245e2fdbee0344b1ced025"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 6,
+    "expected_fingerprint": "f517f7f9c374be22a4b623ec8a9e15ab5cf537f447cdad034596c0dbd2f68944"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 7,
+    "expected_fingerprint": "3069fa89c3446facac364a912e1fb8b68277a776dd425c39387220bb97b308da"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 8,
+    "expected_fingerprint": "816d888e287e414e99938ebda13d8785d5e7399b4638b68208543e6a52a271a8"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 9,
+    "expected_fingerprint": "e312356c69fde9c82982f630533e18adb0b2abcb8a283cf29bf6e6453da7446d"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 10,
+    "expected_fingerprint": "37a1f9f55f65e94bf37f8687fbb1ff9077d57a74c52e81678cd0e2085c114a9f"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 11,
+    "expected_fingerprint": "f395fac531666459436ec2e4d20e3c02abd7f862732b2daa1487748efaebd0b4"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 12,
+    "expected_fingerprint": "78e143e7edf3f4a148edfbe7d8f8ed9e83f06c10f9ca1081b415c7dcb70b32af"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 13,
+    "expected_fingerprint": "c7889a62b3d487d29bf114b5dd7830620779f274eab6ff65cf77344b84ee6825"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 14,
+    "expected_fingerprint": "40b5e133d73c5fd4b90dd05991e339b4646ba58c60e705658bf2650fc584ca5f"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 15,
+    "expected_fingerprint": "4bc1fb9c2dc93a65ea24802f3dc5b2e4502329c14b500ce92616642149efa42a"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 16,
+    "expected_fingerprint": "b13cb284092865b2fd8a9cb30f16e9b31a80d65676358762afd16bf4b9744980"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 17,
+    "expected_fingerprint": "ff99b98a24aaf5495c62b58f82abcef6e7d42a6440940327f4526c6d27b71022"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 18,
+    "expected_fingerprint": "7e5e2473f7cdf487d2c817060f47989f79574ef293ea702632238a708f045f36"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 19,
+    "expected_fingerprint": "6cbf94a3ca81aff6a04b6d4e54f63e2181a16f763babcc2144ad80037c6736c0"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 20,
+    "expected_fingerprint": "2d29b7d34501440ac7ba7d97e9281b3ac0aed22700f82d9b9cae8c5b83b55efe"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 21,
+    "expected_fingerprint": "5f9daf8dc4ff942047e8496b19a442845b6cbe0445a011c8a50845b0ec294965"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 22,
+    "expected_fingerprint": "6e8335ad69a88f4e4e812ef91e6ca57c3e59b91c1c960e5fda84877e49afffbf"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 23,
+    "expected_fingerprint": "da59e7cf027b188e1dd76b817e2e94508cf389ce88ddf5f76a60dd281cff5e9d"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 24,
+    "expected_fingerprint": "d5568ae6e80a39b60d8ae80806adc63746692624e0e8b92c083534967f750a83"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 25,
+    "expected_fingerprint": "551bb998f7d8f17edf8ee4fad47826e8c8d5b361569656cb4b485d65241f7c32"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 26,
+    "expected_fingerprint": "1db1cf9a1b8f4af98ee96f656610af9cf223adda974e2f77bd4c20ac6bbd8acf"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 27,
+    "expected_fingerprint": "4060d266232f67020d9c94e2e7dfc2004a2fce9d17833e1976af1de1662081e9"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 28,
+    "expected_fingerprint": "b9944f2d87826e233104d6e0bb23edacb73cb3766b99b9797c76d6e8d78644cd"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 29,
+    "expected_fingerprint": "27d65a14c415431a021560e3b67871abfe6c12dac16ff414bc887d50182d2ea8"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 30,
+    "expected_fingerprint": "0599615fb46e5b9dadab79eaccd3ab3b5cbfdff3329ac48b3a29fe5d9a0609d2"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 31,
+    "expected_fingerprint": "cece0ceb6395516256334b5afaf81c12d16f96132099967fc421e35d24928102"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 32,
+    "expected_fingerprint": "a03fef2f60ec11ab67e7197c4c31cdc493168a68e0190007aaa4b2a6837367d8"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 33,
+    "expected_fingerprint": "e8a5c6210963dede15763a930d24694a89c19a6b75336a5ad16d8de1db03fec2"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 34,
+    "expected_fingerprint": "822225c3d29185dff96f87a0d18252b1ca511d9ef0344fe48dff749f61755d62"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 35,
+    "expected_fingerprint": "34bf6e1c123375d690b4912385048f6ae87aa52caba3f736fd3d62830976d872"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 36,
+    "expected_fingerprint": "46c0d9245e375534f5022d729d2515c68453b2338a173e86f3b7936d7dda0bdb"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 37,
+    "expected_fingerprint": "623ec1e18bed46dabe41e9ea999c4ab2a4ca412ea73d26b4d5bff72c35fa762c"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 38,
+    "expected_fingerprint": "0c1e6cc41a95d5ff5aeeb34d07a389f4c8e2d058d67f332ed5777675a1b09f75"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 39,
+    "expected_fingerprint": "3693ffe28fbbc70980e8e4176c2759db5a95de0b0a0ef3338e2bac613c7faa7f"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 40,
+    "expected_fingerprint": "356ea4c65a4edd6c87f3aea3b549c2895888a6ac7b33381eb3bea717b34c6d61"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 41,
+    "expected_fingerprint": "9f02e52bd6acce6febc409b84e406b16156c2bb3892adb3be11bf57bc23a389e"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 42,
+    "expected_fingerprint": "af9c2bfa6847740643a4b94a8738a5a9562bdc0da8e28f493a5066a07ad429bc"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 43,
+    "expected_fingerprint": "49e5bb96cf04cb6a7c98c90f2eaaddb8755fdc0681db0a3f58861b859a45b98c"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 44,
+    "expected_fingerprint": "13e873d54d7bcd4a429124f42cf425006ac42ae70721f03f8deb9b51fa96f2cf"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 45,
+    "expected_fingerprint": "9001c2a92d1df25d58e259218c1f0c82514ee4b45bc79fb12b6dbd74f003abaa"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 46,
+    "expected_fingerprint": "aed2f5c45765705cb6aed912f6dae9ea5d912064f0dc4f80ea05037da2848359"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 47,
+    "expected_fingerprint": "397cd73690348f9ee1eed5b2c7ab2ecfc251c9abb5e028ae207f32c1eebdd1ca"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 48,
+    "expected_fingerprint": "61204cfff28552714d35c67084be4684a46d982e869ea66f9834e014ee802976"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 49,
+    "expected_fingerprint": "5cd686834399d5301df0a3a890ad82e6ac73fff90ef52631bb037120625b91b6"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 50,
+    "expected_fingerprint": "6d6b9f00d7d97d123a8a578e75b512eca5b13eaa2b585bd621ca94dd247a4eeb"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 51,
+    "expected_fingerprint": "569b6833619072af604d7cc8781a7073ef67f6173fa297154425bd8d40972056"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 52,
+    "expected_fingerprint": "f2f401410b2afc0c84e0caa7ce7edd971cd3d633a9855e6bc0271898a10408cd"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 53,
+    "expected_fingerprint": "6f3e6894c81689eab2ec7d6bbd39f54340ba7b4d04bb859460191b70b74fc282"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 54,
+    "expected_fingerprint": "b3703b7e2c4ac019e08479be316c750d68ea0a94977e985a2be6ede9ddf1e5ce"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 55,
+    "expected_fingerprint": "d3caccbf71376d7a8c6f22ac4f6630babf054e7c6c1337eb85b5bec18df36bee"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 56,
+    "expected_fingerprint": "96f2482171c14547bf2c75c841e1a7153ac8da2aae8d5c7b0de07a988dbc1e1a"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 57,
+    "expected_fingerprint": "ac3717af2c56bfa59494e307ec156aa1b6329f1554e3cd8c03b0c00c6ca52c48"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 58,
+    "expected_fingerprint": "d8a4e0fd43d07f3fd62f632c1245f187095b298048c9094eda28761da53b7803"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 59,
+    "expected_fingerprint": "0be50080fc04dc649e37f4b49a8ff08ecf8f1530c5d727d80592bfec57caba40"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 60,
+    "expected_fingerprint": "45549de42cd0ab40f26f42eedc175fe7fa3017da6b64405abacae24eb146178b"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 61,
+    "expected_fingerprint": "b5e498e0f9985617548eff2d688f3fda64bc85a464f30e9f987a8feb274c887c"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 62,
+    "expected_fingerprint": "0bc7bfb537ee82902fb052d84a3e801ac55bb789fc10032721e32be288a1b55b"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 63,
+    "expected_fingerprint": "46d6a091aae88a653fa2514b6a4ef274b6d0bdf8d8b2cf8ae1e5f31e39f3dcca"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 64,
+    "expected_fingerprint": "2ea202d29b7f9e6024b313276824991b27d249b1ad32cce6212db6a27793d606"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 65,
+    "expected_fingerprint": "a34ddb70079d5ed5e0d3e4317b8aef1a75686d5dccbd8f37c9b5732b43067006"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 66,
+    "expected_fingerprint": "c7b727ee102aadbc1fd05edc61f8ebf4ac9ad1b026b528e36bcbae98e83d7938"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 67,
+    "expected_fingerprint": "4ca984447ad34f069bbf9844121bab4c22154f7b15232f064f7139756d6940d5"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 68,
+    "expected_fingerprint": "fa9ec334f5e6557ba027dfa9eaa30bc7b82b3d22626b8e5e5c5232f97942dc2e"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 69,
+    "expected_fingerprint": "b7ec83e31ed461b54ab48b896de6fb84f5e452834d326c33c256cb21e0a5c681"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 70,
+    "expected_fingerprint": "04e5335a5110d8f280fd0bd69cbac602622db922672af2418584afbefd0e4fe8"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 71,
+    "expected_fingerprint": "f673da19a81269c6f88ceefad8d3f52e76c2fc3377e41e59da515fc9b34b3aba"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 72,
+    "expected_fingerprint": "f391cc9300c0cb3a199c902f93f92c11fe9c03f59a03ea9e202f1cdd3cdf69e7"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 73,
+    "expected_fingerprint": "ec17b7a75d124d5bc1d307b061db342ec192948111a196aa3f1f2bac59ee7d92"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 74,
+    "expected_fingerprint": "d9a01b0d376d77f18b3f947d79d815eae115fab2471cf8e06b5b9f5f391e946c"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 75,
+    "expected_fingerprint": "bebb2766a7da17d6c0f8be7a98ca0501bdeeaa498dbbc320de37bdf60d50d3a1"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 76,
+    "expected_fingerprint": "e5ab50d1a9972934ea05e899f4cee11b4623efd99ed39ea5eceda5280e19791d"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 77,
+    "expected_fingerprint": "bdddafd4361afe45a922e384f8ed5ca32cd20bdcaed3accd84532916c85e4ce5"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 78,
+    "expected_fingerprint": "fcdaf4af62715b09c0ede53a48bf40cf543122c2080c7eed01336b958ab111ec"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 79,
+    "expected_fingerprint": "1babc8a02da4046c3f1baff9b4777a0514e210b33a897e834d8638fca8a0db81"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 80,
+    "expected_fingerprint": "c5122472acc829b036cd2f599ea5d351d37779292dd3f4e88634c8bec8941db9"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 81,
+    "expected_fingerprint": "71b10d37058ca9d6f68eace493715bd0e00f8ea5797ee54474e6235a47811351"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 82,
+    "expected_fingerprint": "ff1e7b7b39814cbdd9a90ce29b7bfd327c9385d8189e89f57f0299d8fdd1d30b"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 83,
+    "expected_fingerprint": "a33ef6aae0816c518b029272c0950d8377e7ddb224e8d77e061971cb4383958b"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 84,
+    "expected_fingerprint": "0827e3b4201a931f0e73cd96e641c68f6479a92c9383da3f663ae19c265c6223"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 85,
+    "expected_fingerprint": "20059b893be7b9223fda17301d1641db0d7f330adeae4251c6422cf725b16c2d"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 86,
+    "expected_fingerprint": "2f10f3a32b5856fff6aaa7d98553755e9196b2f3a5cf9632d5ba2db305f1cbc1"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 87,
+    "expected_fingerprint": "120c99bfe91732bfc9e7b5c9fc001e1aebd59a1fd8c67ca90fc01946a73daed8"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 88,
+    "expected_fingerprint": "9632d6c87c970ae7f3a60d890ad991828cd213aac8a40e2b89d82a8d8eeac488"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 89,
+    "expected_fingerprint": "0aa6ee987ed8175ad256083e9706c9f71edfab20f25a6b9360cd0abc76cf5087"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 90,
+    "expected_fingerprint": "64060fb616ce9741f29bdcebb9cd9c1bb1073dec0ef7635d24c4fc8721fc53cb"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 91,
+    "expected_fingerprint": "322267a11824798801d271bc073fa71409004df17d00c806272be8e69e604451"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 92,
+    "expected_fingerprint": "744e9302230c4823d9f49a2108a4c314d04e89514c36858f9c0702951b223158"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 93,
+    "expected_fingerprint": "fc3da398bf377400db9b13b38a5c75fad36bcdda9fd5aa4be8070dc816e54e5d"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 94,
+    "expected_fingerprint": "fb8ce11a1a69058eab2c662d36fc92f6d6d972080a2fa7bc68452d61f98ff211"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 95,
+    "expected_fingerprint": "2439fb5cecdc315090a44c08b1607ff8eacd132ac50c716176d236a75df82494"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 96,
+    "expected_fingerprint": "5326a2ccdd9483a5d9e8404326c3ea73b0be13b7de23aea6f3e5e79384f97653"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 97,
+    "expected_fingerprint": "78213e0b8cbb3b07fcd38f64983566a52f7ec90cab72cd2e38a813e239dbbd0b"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 98,
+    "expected_fingerprint": "70c174a8648acdf485c7371b8adbe8c77dc48b0c20023da584b90a292cd6f014"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 99,
+    "expected_fingerprint": "e14a9b0fa2ef5f9982b3d7a953ee9358dae9bace52db3418c40c384688c232cb"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 100,
+    "expected_fingerprint": "3e9aa8c0f73170cf91e75af8a0418424d460f35d6124dade8ee82eefa4ddc915"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 101,
+    "expected_fingerprint": "d83acc3e25f4b508bcc090714aef9dfcbd25a4384ce430f870f2b33146f90516"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 102,
+    "expected_fingerprint": "46457c60d5b4d71b73b9db484210bf468915964df081b08572e33e5cd0eae6e7"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 103,
+    "expected_fingerprint": "486a5b4bb0f8e5372ecc6548f2515f596206bbae2b994a45953a533715117af4"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 104,
+    "expected_fingerprint": "73426882dcbaa1e6cd33f9303f37501a68728d3ad6f8f438cfd567bde2e0eae8"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 105,
+    "expected_fingerprint": "83404d23f602ceadd8bc208666542d7a8e3d1e3fec384e64a5c7934611d88080"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 106,
+    "expected_fingerprint": "373e3f409b7249568b270337ff0ed5f94d80f15e3ef2af73afc6ae2cff85b5ad"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 107,
+    "expected_fingerprint": "832ac55b11a97f4d4565f0d6ec2fa466fa9058d2dc7ce6c7f8e83747aa5721e2"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 108,
+    "expected_fingerprint": "116d5f30b72b2a9c79bc8b4530221fbeaa44a9d61d861ccbab337cc7133a1927"
+  },
+  {
+    "campaign": "paper_highstat_01",
+    "job": 109,
+    "expected_fingerprint": "77cc510b8f629c57fbba205b8bdabfcb9f1a3cbff56b8dcdb8b5c0c767e60404"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 0,
+    "expected_fingerprint": "3d76ae62ad676024320d5c41cab7be8cf18ca38b30f266afdf4aff5efd3155f2"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 1,
+    "expected_fingerprint": "8b1d9d37f74b01421227dac342d15a799a3542332ed5a3cac47c8ec612085093"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 2,
+    "expected_fingerprint": "b47918ba2ed2d450c52857688b40316cae1df154edcefb444802b8d8ed39d957"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 3,
+    "expected_fingerprint": "b4a8815c15c5c16761087201fe8bc4379d11a4c1dab69113d9074d8f326c5845"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 4,
+    "expected_fingerprint": "9a7578696fc620d3e0965b0867497be2366b9778ec7349686e6025a0ca9e6439"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 5,
+    "expected_fingerprint": "a2227e70cde12f7e36fdb2f7278ff7d59e3403fcbb358d5db692ec8ab9079169"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 6,
+    "expected_fingerprint": "8edbdb138cbd96392b9d7bd19e00f013e5c7da11f4df712cc1cebc041617959a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 7,
+    "expected_fingerprint": "7e011cc029a144e57a2b3ca26177f82776f2611de37d6d9128cea2dfe8a8e2e9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 8,
+    "expected_fingerprint": "f1b85a138d8811726954b361e5bee90250e46c717f9af27d1cfcf56f6d21f29a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 9,
+    "expected_fingerprint": "1e8f74b76b01948efcdf4ca84296c763d99da8a157d2ce8d4aa10686a85603db"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 10,
+    "expected_fingerprint": "1b71161b2e310656fecb591a331d34ef8564cebf473ce7ad73b21d7d0182f32f"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 11,
+    "expected_fingerprint": "45357695e1081f95d2e7be4be6747d57954511c1ec88234e0c433e39beb8f8cd"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 12,
+    "expected_fingerprint": "d604145b0b783b86b739881b8c01eaa71ee8f022a26ff014fa3db606ac52d483"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 13,
+    "expected_fingerprint": "971e473c34e97a53209d58493c8cb8bf7fc56428da56543c34c5ad43088d3c4b"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 14,
+    "expected_fingerprint": "28b0009f413c0afe4949b2865e2c727a054523188310ae718dc65b5955ed1972"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 15,
+    "expected_fingerprint": "d9d657076489d361ebec07f01d767486db6a4c0b095ea9aaeaebd9c32f0ada63"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 16,
+    "expected_fingerprint": "0892950e80ffbd1a70bd926073bd84d955c24668158bc8757013854fc66b9191"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 17,
+    "expected_fingerprint": "b42a175af747c91d0fdc33fcbdd50efdba2af4f90ee382cdf74b87b7d1c9c4c2"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 18,
+    "expected_fingerprint": "95a89691d7fa094323f2fb87415f92e52ca9c49a464d72474941e40f9ece0018"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 19,
+    "expected_fingerprint": "a725f8bfd2972b9a854df50c9227d6d8988ec7572c4da836bad99a866f7a9a87"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 20,
+    "expected_fingerprint": "19ccbcd1d362cef2646c40b44d0b38b3a5c3ebb000f59f0a639bb98b41154f36"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 21,
+    "expected_fingerprint": "fce7e67678ea7a8e3db2429bf83c58c39083a6d2acd46c930c0675428633a3d0"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 22,
+    "expected_fingerprint": "43bb41a71fcc4e21df7eb00448d55e8e6c49f689c26169c99e368893d3f3df7d"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 23,
+    "expected_fingerprint": "7c7876c80711e47a38ea4702c64f4d2b43c25cbff7d2cb3693ccd5137ba264a9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 24,
+    "expected_fingerprint": "214c740e44287e59677511988bf5e53707a8aee8692bf9031a6a4e4aebc35893"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 25,
+    "expected_fingerprint": "ab5bf168e8646deda5c073d142709cee5491b8ee2c7b1d158a58f4a85fca7964"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 26,
+    "expected_fingerprint": "3f89bd0cbac1f9773317fca0087e8110bb2d662305299571a13c9afe056d51a9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 27,
+    "expected_fingerprint": "d7808e8b4236c2c349456c94265b93a09118444feed50d971206252116d33fc7"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 28,
+    "expected_fingerprint": "f2f8b10947e45cbf3ddcd30087a331cbe7f44b47894cd43ba973a3a33defeb65"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 29,
+    "expected_fingerprint": "56cde521cd4d77eeeaeea1b980253f2ef45e40389915cd007e62bd38fcf506cd"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 30,
+    "expected_fingerprint": "ff591d52bd67935031cbb4505f3dbc296d74546b2593f744924fb64cb5b99af1"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 31,
+    "expected_fingerprint": "ca5307d62f17abcf316aec53f4de691a0fc5344945639149aa4c5971844d1d5f"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 32,
+    "expected_fingerprint": "e0869c321965c902c852fe5ef10f13d170d3ef565ab4cf6ddcecfa63b5aeca94"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 33,
+    "expected_fingerprint": "dbae105814fbe66b751c062adca53927bc28a3bd4f8eb2bad0d27cd694bb195b"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 34,
+    "expected_fingerprint": "2bf8737a1da402f8e1550cf9f55dcf9e4c75a8060b8e9e63325d035e0e9c9431"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 35,
+    "expected_fingerprint": "af3d73686e4af5b4256e6d9ba98c548a9f47586949d73ab018bf495132523096"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 36,
+    "expected_fingerprint": "5e45767e5ec56492eaaddb07bba6ef7baa8af2f9eda1fe4708665d53898ee45b"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 37,
+    "expected_fingerprint": "9996d1e9fc21aa68b5dfa446992cd3b9ace1bf7532e528e014f7113710661918"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 38,
+    "expected_fingerprint": "94d85cdcb55734e7354502df1efd30136a980ad6f884a017eb044be4b44f6b6b"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 39,
+    "expected_fingerprint": "de0a6f37c11d7805690109c8930e59367deabca371dcc200f135907fe107ec0c"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 40,
+    "expected_fingerprint": "302379d70eee65655fc04af681ff0b2b81fef2d2b2bfc10cf6eaa872e96aacaf"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 41,
+    "expected_fingerprint": "9ea2f90126be0097a564bbdc6021e3ced8a6404ea8a860199061f00274befb2c"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 42,
+    "expected_fingerprint": "b6a82b5a7fc8e34ad53bda9833cd2c9fd530ff9dbde9804ac2190cbc48ed2aa4"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 43,
+    "expected_fingerprint": "910c0fbd04153c0e5b4e4a2b4d3d5af5bccab9a53a51dc8b3590a4baf5869098"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 44,
+    "expected_fingerprint": "a79f6b1dba76c5767f109d3cc0c3638c8d8196a42ae26f63ff766fec9bc18e89"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 45,
+    "expected_fingerprint": "c470326a40c6ba273a224fa45341d7795cb2e11dd3ac4625db253e09b856634d"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 46,
+    "expected_fingerprint": "5a30886ffe47d8e4567a6d52c2deb7b695dce4094e36815f5dd1183eb75ab96d"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 47,
+    "expected_fingerprint": "71b104ea7c9874cf230ac6edda33d4a978ebf4182f18720e89702fae61d1f303"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 48,
+    "expected_fingerprint": "e14b5123b8e2838ae6860036aa2b3b8ed32e97dcc39079e67d2bd9d8a723d752"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 49,
+    "expected_fingerprint": "66933611649b98ff55581bd3d91331cc44d0a586570700e6a010d3d24786fcd2"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 50,
+    "expected_fingerprint": "a8845afd0f87d4f3e19f73b3e06d034fa102edf830936fac9527b808d40fa86c"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 51,
+    "expected_fingerprint": "028937addbac50318c723420809031112b60aa159d21e9c44e30513f4715c301"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 52,
+    "expected_fingerprint": "40bdf20a15bdf03c7beb653a1431d9dd8823629832f4f575b90f32e389b2acd2"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 53,
+    "expected_fingerprint": "2884abac1450c67a2a4eafce3972a0e1fa604a30b379a3a5b06d0e94ee4fe54a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 54,
+    "expected_fingerprint": "3918d5c93ad31cdc6e42814e71566e6702fd533dab7fcda7086584123837f2a6"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 55,
+    "expected_fingerprint": "958b56ee734f50d70cd0d60256cd63bd8c11a79df2ae41010c3d62fd1332f40a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 56,
+    "expected_fingerprint": "fc3078ecc6d7f526a1ed4e4f4b1999d6a023c8069cdb04daa7be51b8bd21d54b"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 57,
+    "expected_fingerprint": "ec4ed03cd21e203b74af13f6973ca65ba33398d7f2d92d2a45acd934b0bf6dd3"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 58,
+    "expected_fingerprint": "5e75ba23a4cd602c6355cc36980a916e8b9dbf232907f27dc773e49c50c858a4"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 59,
+    "expected_fingerprint": "8db11567694639fa92b156fa817996c5b97400bed5c1fbfa1367e2a5bc45fda9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 60,
+    "expected_fingerprint": "368587478cd9f4dc2165d0a4eb3169fad933e59cee0538a6387b506c3f62e609"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 61,
+    "expected_fingerprint": "e0db81b82921a1c8bc58aa9827f86a56cf1700a760687a4dcfdcb40487dfaea1"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 62,
+    "expected_fingerprint": "70ebfe745e5a23e6f917f3f5d4446de6f3c3ae5b24d6d5ebd8c0568515a554af"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 63,
+    "expected_fingerprint": "8b1e4d29b603ff2d6a0949eb0471dcb0f4c9e5e175e38eaa69e138417ac479ed"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 64,
+    "expected_fingerprint": "25b27ff0d83f9d57ce3f2ddcfadc0c700f6cb057ff3bc4cd9ac6cf01d79f8ec2"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 65,
+    "expected_fingerprint": "5cb78c4b38780af99346fb02562589fe017becbd2badc6bf182c247c644b50ae"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 66,
+    "expected_fingerprint": "986b6edc46984ed8614fcfb73fbd63cf01e26f61ac573fddf35f942a18b0b546"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 67,
+    "expected_fingerprint": "6506356b1d1aabc0cb7d14b0ed93ca39a4d823186b6cf146538ea05467b0b8f7"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 68,
+    "expected_fingerprint": "0b3731e2075771c7b9de621c03d0c2cd818fdfa7964ae1b7b34a54ea346135eb"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 69,
+    "expected_fingerprint": "323f16ced15581fad9f41dd86ae46276040ad507ac59e92e22b96e7e4064bb85"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 70,
+    "expected_fingerprint": "78e7fc291b17cb8c16d0ab5c44f268ee5434a7f3d989b510e705951f6c22ce07"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 71,
+    "expected_fingerprint": "f58b30f35394c18cc9901738e7051d9339477bea43dd0904d53bf6d5c422423e"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 72,
+    "expected_fingerprint": "34c671ad48780019a92c2ab800e5eb52e06fcfe2f70265277a7e3121b0f8d522"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 73,
+    "expected_fingerprint": "2b62d5b76deb1ef309d862d2001b7a53a79c0ee3d9ee2f3213cb39e8a40c36ae"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 74,
+    "expected_fingerprint": "dd8e759f231d2c34323cf1cae36027d5bb0b63f5a37fd72a60dd8aca507ded3e"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 75,
+    "expected_fingerprint": "80db8ed725222b72c9c3dd27ccf5650cfdb91ad19e0d7aee9f3a94eab01cc922"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 76,
+    "expected_fingerprint": "f3719f710c682e99b97b2298e077ad80ea5088b6f2f056e5d3819a46e4d6b9cf"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 77,
+    "expected_fingerprint": "ec35717cc598ac8092de9d460c72675d9e809bec222fd86b8ead0c016ef75d82"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 78,
+    "expected_fingerprint": "c1744017179b8e0fe66541c203a1e97cbe23803dadd6114f448c82c2f1afccb3"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 79,
+    "expected_fingerprint": "6554aba075a5fae6b89bca2f478218ee8d606881836cc1383e62757dc2629732"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 80,
+    "expected_fingerprint": "ce71d6c5d02f568e234046a79eed840d6214f7f2869fdf57b11410270e624fbb"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 81,
+    "expected_fingerprint": "73bd61e3eac6135f9ce20bd46b831bb24244885215f5b30f0eb4e29afff8589d"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 82,
+    "expected_fingerprint": "fb0292ed8eb1adcefa9a45133767172dc11f8195ae475f4dd362b13328f9daba"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 83,
+    "expected_fingerprint": "a40dfbbc32b31b79fe3d9d5ea6cd0d5c25573a88829d0686093b2ad794c114c6"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 84,
+    "expected_fingerprint": "785a741569e7271190ef5ad2635185c694a79d2e196baa1f2d432cb54cfb5387"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 85,
+    "expected_fingerprint": "5dd90e85c54cc4676c094ed03ed3e64e1cf71d1fe834328d16575e2951511b88"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 86,
+    "expected_fingerprint": "6c43ce9751cc062ad992074e890a4d46b7272cf4cdad32d55383fb999cb8b8a8"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 87,
+    "expected_fingerprint": "f6053c8d292dd3d855b95e28e7f7f90e75c8c1d62034c37c34c3dd62f145574a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 88,
+    "expected_fingerprint": "c3df0e97b2f1aea89d75828eb0592218b97832772a5098b225c1e39828158fd9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 89,
+    "expected_fingerprint": "d89b9c716416a48c842ff3def4df7a040d9b1b2ce1963dc623a2416a922e6ed1"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 90,
+    "expected_fingerprint": "f6c7f3f5275818697ff2100c77a2396a653d14793e7125c2d6ecfe774ccdf3ec"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 91,
+    "expected_fingerprint": "84fce606dc8fa9640579b8776ba859de0379cc54f9312b88886f0ad829cebe80"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 92,
+    "expected_fingerprint": "63b1436ca41692b4603c5872e0dadcaa9487b711d2f70b62149a5a4315067636"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 93,
+    "expected_fingerprint": "2fabfbb218f6716d9bb4329518d8f08e2265056e19b968afa264e47099cbc653"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 94,
+    "expected_fingerprint": "882215b43135b3d7b3f82562f06b5ab6e8df0c701fd0288cee2a66c6e5747f24"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 95,
+    "expected_fingerprint": "47acbdf02758e2bcdcbcdf5eb0095f63d7e55b2ac2447e3ae272738639525d03"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 96,
+    "expected_fingerprint": "58872afa7ec9a0340a440278b7a2d3bf3b4e11b9655ed07923646affc3e497e0"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 97,
+    "expected_fingerprint": "b01b21aa1174c41ba72d8b039e5e7bfa5f41bf5e8ee1b7f74d38862892424838"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 98,
+    "expected_fingerprint": "4f7361daf81c8bde0c314a0f523c1ac50aba84c5bb00a6e8c317f8df06ba5290"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 99,
+    "expected_fingerprint": "8fc3c6f86588f7a67c57f33938e7c8bad0a237c799206fe8618cf379b096186f"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 100,
+    "expected_fingerprint": "162fe8d9574730e37422b144914890a06ad970aa73e850a74e2a3ea61b06db7d"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 101,
+    "expected_fingerprint": "96933010f863a72b95a941d4771ff765ae85db020116badcbb6d2c8b8ef8e40c"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 102,
+    "expected_fingerprint": "5a5ba8e5d077092795927dd71be95394833ff4217014b01ea0f4b3ede7c46fa2"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 103,
+    "expected_fingerprint": "ad5592d1c0ad7274ecdf680030d549f6945752bde6bb1f3ef778e57eb3931499"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 104,
+    "expected_fingerprint": "413b78926e1756ab7d8f2d80f1b892d35efa1c834b7fcac1f0835bd0d51adfdb"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 105,
+    "expected_fingerprint": "2041f531f6e4085706a7405c45c36f061263a78ded2f92a7f5446c15cbdc4703"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 106,
+    "expected_fingerprint": "4cd712ad5cd44894acdbb21a28f4ece5c9d19c4292b7becb4a1b8c747296e83b"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 107,
+    "expected_fingerprint": "bc193b4d8c17ce4db3096a0c4d4007297d8d0d3c0a37cdefaed4716234190f88"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 108,
+    "expected_fingerprint": "7ecf22023442648f8137b4a112eb7731c04b6558863998561dc452394d589f79"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 109,
+    "expected_fingerprint": "4de45f84df2436888493d8e8066b2d6424024a52f5ec902fd51421752c307ff9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 110,
+    "expected_fingerprint": "06acf05bc55887ed4c04a52c3e2dd547da621678f0e250ed2c4307b67e3d5767"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 111,
+    "expected_fingerprint": "708ed405e97ecb3c948e5ca9e51b52027836112a9fd6b9632e880ca10ad96413"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 112,
+    "expected_fingerprint": "f398085e85ede7e2ae6f2b1dee50c7353f2c0d1633f9c047bb4acea5048481c9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 113,
+    "expected_fingerprint": "41dc0dd08c7a492192b1f93008cdfe35ad3c6c16ca2d1e1a5d7794f3989db7b6"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 114,
+    "expected_fingerprint": "bcf267db7cc491c3a66894971696b74237241fb4cba9ca88386dc0bf68fa66d5"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 115,
+    "expected_fingerprint": "3886de8f5341d287cd3c4d6ef329b605095960bf08daf4c9868b095c4544b619"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 116,
+    "expected_fingerprint": "199f6a6eb60071f77d7efa7752588f308abaaf46a06bdf237113d4c8851518e3"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 117,
+    "expected_fingerprint": "bf4e9ea60dfe463be72c014b013067c351121b5155e5b47226016e3bffec8c8f"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 118,
+    "expected_fingerprint": "d5ae6cbffef89b6106176a4488f507082a41d3b8324e1402821d9af75c24a83b"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 119,
+    "expected_fingerprint": "52ba1f6826deea45b6e5cf2e952d7f35bd84d59ab84daad3b528d6d6557f32f9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 120,
+    "expected_fingerprint": "1629f89932c466aae6b8eafdaad6f00456b6aa834d68c5009c03be6214a6e806"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 121,
+    "expected_fingerprint": "90e84c8eb0ba306bed55a69804b8ad4575fcc2c0fe27c0ec63b834b759f3cfc3"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 122,
+    "expected_fingerprint": "8690117ea704d2c13546844312699666f316646e2531c9a78a1a4303fd0662e9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 123,
+    "expected_fingerprint": "fd434a6adda104558c96982cb973ffd2143d46e0894881120be5e7e462cb04a5"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 124,
+    "expected_fingerprint": "9a4079e418f9ec0936af18f4d34d89f8309037eac87f020d0849564fc01c38af"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 125,
+    "expected_fingerprint": "a20e9702640c7f96e9b26cf724d40645a334d68714cab9ce075e0e7461897fa9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 126,
+    "expected_fingerprint": "468dfbdc9ab4c259916717b3e7b32f10fe6d5516c89b92649d0817c00d59ddf9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 127,
+    "expected_fingerprint": "1ddafba6cce5c0c45c12431980913ac50361d90b5b1ac9d111ee20e0ba4cc6ad"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 128,
+    "expected_fingerprint": "a4e96ac34f5e35aadd5ab671658059ce308df8dc21aa6d61fbc3044fcd6e2872"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 129,
+    "expected_fingerprint": "da726c85109e94ae5d880971c3d612782bda5533499966e74c9d2247d027b233"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 130,
+    "expected_fingerprint": "241d6a4b347c6781ecc5d95d78fd32bfdb63995c62404cee0697294769dd9928"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 131,
+    "expected_fingerprint": "d1df6206ee1280ac056ca8ac8bc266030d42a9b4a46024aac66ad86732bba7aa"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 132,
+    "expected_fingerprint": "a8036fe760aede39839663b661a34670ce246478eb1f6bb020eae5fab5916f4d"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 133,
+    "expected_fingerprint": "dc2a3833a461b07f954ad94309b846ffaa7e0857801d18a6bfaaa90574aae130"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 134,
+    "expected_fingerprint": "33787e3b4731136c2587027225d3c7a5490f6ea2d09e2af817684e087e3f2133"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 135,
+    "expected_fingerprint": "b2cb6e0fdbacfea63b2861b0e8392a73675ff7c9a508e3f0f6e1d085b9e11990"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 136,
+    "expected_fingerprint": "6cba907e8814aa5f53c3f9037bb3bf454762a6d8bee8bc0c9e37e1fca2fdb59a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 137,
+    "expected_fingerprint": "559a2d5a17335bcc5724fb50bff77ecdbc8b82afee4fd55d48f637e623086320"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 138,
+    "expected_fingerprint": "bed414b239d2d5dbdec93e2e022dcaf6e07a9c230b4838b1dd0a2a3722ef0bc3"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 139,
+    "expected_fingerprint": "932d5bfcf67d1d6271e13cb2cbc166026ebc0428a1c5f7d73dc70ed0fa9eca9a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 140,
+    "expected_fingerprint": "d5485819a98055bc53c4e03901442409a1ee9ce8c4b268980ab7d8bfaf73b758"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 141,
+    "expected_fingerprint": "2f05a4bc00c8a05e3d2e940ef19bd463363d11280032b2d1a51231998948ad7a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 142,
+    "expected_fingerprint": "cc20151d4e741f8a8ddc12fc47cfe7ed29fa429af86c98a2d8ae21eda51ad1f5"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 143,
+    "expected_fingerprint": "297935944077f0850253872b2af3be2e5b8327cae0dd650f201b0d4e020a5b0c"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 144,
+    "expected_fingerprint": "fd00f79ef4cb9dc219f6a77e7d0fbdd8bca742698d71e7146719fa5b7a45ec60"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 145,
+    "expected_fingerprint": "4b398ecd9e24831dca4467a37ce539f6bd3fb98a560719ca6b2a81dab3636749"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 146,
+    "expected_fingerprint": "5f1f0ca2dec54f024dff321b60edee3bf051ead1a58646b555926260456e9e0b"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 147,
+    "expected_fingerprint": "c4e66b62bb05ac22ab87562a7d70b7f765e486fe12cdba29077f9ca8b1994bc7"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 148,
+    "expected_fingerprint": "f699e6d19df297820ac556858a916201e1de883d51f171cad2c58e5bcd3d2ec9"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 149,
+    "expected_fingerprint": "231cc29f2501fe9c82c5f978a961106a5180ded65ca9e06bd6b1e37cbbabb625"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 150,
+    "expected_fingerprint": "cf20c5630f987e2848278a576c7a30eff5f4df0717dbf77ed41a08524b02689a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 151,
+    "expected_fingerprint": "444ee8e74281117ef6ea6c2bf262a9dfcdcba626cda1d70ecc37754f5b44e0f7"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 152,
+    "expected_fingerprint": "6f0218d4c73519cd8ca23850f8dd3479a0818ee96fa564c000c45925740233f5"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 153,
+    "expected_fingerprint": "edec423c7329a1862314fec99cf25d5e3a469b7182acae68775d149a4f893f0e"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 154,
+    "expected_fingerprint": "67b02118f794f7e21b5ba076cb0121bc81f18af45be595bfdcd1d7c2e4fc904a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 155,
+    "expected_fingerprint": "39e75b19d42b757a7c94a8595e983bae749675a12f21ea99d72aeb0676ee99b2"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 156,
+    "expected_fingerprint": "60f00b527d4e1b1d579e74a11ac57273c43df7795ff4a274dadf661f1c6602b6"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 157,
+    "expected_fingerprint": "f12522aca7016bf725621a1c015baa7aa555d5926ca52ac5ed5f9b3b6df5ad8a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 158,
+    "expected_fingerprint": "fa170ae22bac20619d088695905a0e24e835aed9da6ef7500d377bda23e39a34"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 159,
+    "expected_fingerprint": "a0177dccd9da8020e841f58ab9ed29f985f2705475dc82afbf7d767f17bd6537"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 160,
+    "expected_fingerprint": "a8354ff2b78a2059c9ef32ec5b22c85f32463b836900904fb922f94475038592"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 161,
+    "expected_fingerprint": "9c9aad88458487402eb34a62e4ab35d410dbd33bbd1aa5191cd8637fbf0ad7ba"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 162,
+    "expected_fingerprint": "e9d651cdb924b1d5bf53464b9fb6cd2c2024f671555ec397e26734d31ae538f3"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 163,
+    "expected_fingerprint": "caa57a8bd5cbf9a50df7e54525df951f3dcce5ebf4940be3bb531cd7fb5f95e6"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 164,
+    "expected_fingerprint": "b6cb65e8945a559253e27210e4947ed4d9cf4dd6af45427e1e5b69a4b12f02a5"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 165,
+    "expected_fingerprint": "735e5246e9384f272e7a851769159048d109b08050470a3b54914333d258562e"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 166,
+    "expected_fingerprint": "bf86303addb74075dbf866bf9bd390b52ef164a9a388fc7d866f72deee64c60b"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 167,
+    "expected_fingerprint": "c82b351475d9417bf153983a8b35e6bb9e550dd7fe3d3f7bb0af54d13a48a9fd"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 168,
+    "expected_fingerprint": "92504a003017a7c54ba1de64255493bbc3de77f7e45b74b2adffe9f3cfc679ef"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 169,
+    "expected_fingerprint": "940c6d35ac2c1c8fae5171d742025ceab856d3a2aa92e8e53f2468d878ad1335"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 170,
+    "expected_fingerprint": "00de43c067548f6e449d1cb6186c0a650dec5cfafd4c264035c12b97f032a9cb"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 171,
+    "expected_fingerprint": "56725e37edd087345dd220026a98debdc36c8b2485c9ee120a07832c8158ba82"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 172,
+    "expected_fingerprint": "7c8b3abb763068155ca9efeb6449bce0687130d104ddd70a5e3ed8f717e6a286"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 173,
+    "expected_fingerprint": "14657a64eb9494ba340947f1e7481ea4815a5f27bdb4d6ea631d45104c65782f"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 174,
+    "expected_fingerprint": "23b611e12e29bdcf38b093cf9f849bba6a44270e08d6847fcf5077c332a082bc"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 175,
+    "expected_fingerprint": "28b262ce0a3eec44d088d746544498ce721a47c2d8ec28e21df8de879e65e0bd"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 176,
+    "expected_fingerprint": "6860676a348116075a08530711b3b6fee748f3481ffa5bf99fa13438b131ec95"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 177,
+    "expected_fingerprint": "2d8da8ed7aea6b1c5d74461edc0df6d81a4caac36f66b247e49bb2198b31ac29"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 178,
+    "expected_fingerprint": "5149e246eb4e4aa136a5a3eb8a9c236f6abb5fd930590bd18663cb4358a7d6a7"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 179,
+    "expected_fingerprint": "e84c607fe1c1e4053f904b5fc9c99f73ff88bd801e77859e7d9da50006962d49"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 180,
+    "expected_fingerprint": "273c19ce6724ca9ae7afb6b287f3f25df8be5e8d4cbe3ebdcfa97b516f2e4741"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 181,
+    "expected_fingerprint": "eed6ae951aefeede733ea68df26718ec5c5b1dda87e16e4782c74f4cf587106f"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 182,
+    "expected_fingerprint": "f0a58708332b20fed42137417406e3d1d071861d46001f5ae8e8cb9d463c9723"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 183,
+    "expected_fingerprint": "80a7eb908907d81ed41ea3039d464aaaabc28fc4b18737bacc6187068d320ba3"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 184,
+    "expected_fingerprint": "b17aa5f527cf8026adedbc465103dafab27622ecd1f9e2d31bd93e6a026fc33a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 185,
+    "expected_fingerprint": "eb282972222ae5d4ba64a42545b91e7fc67633b38aaa10f7291a83acf6de4044"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 186,
+    "expected_fingerprint": "3b4b8ddc9b32d7f4763378438eb58d4a1465cf0f5dca1f948cc1e752652f12cc"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 187,
+    "expected_fingerprint": "20dafb13974147fb692865e5b417c768f211b5003030887bbc96a39c23c3ac19"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 188,
+    "expected_fingerprint": "857eaf6be9366c14e17dd367d8ee423efa68eca4bd267908b2b55e3670a3ef1d"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 189,
+    "expected_fingerprint": "5a73c86a386b83f47d0a86624ad20683af9311727898ff4bd2e1180eff9315e7"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 190,
+    "expected_fingerprint": "e03d78b4aceb5c2b923d1b9fb8f50157bf46fb493357b96dd472b7477acd5635"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 191,
+    "expected_fingerprint": "27a9e4ef5aaf533f8574fcf173898d97b0344c0751ffa24e80650a50b26f2b8e"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 192,
+    "expected_fingerprint": "56c89ad5089a294c2babcac0d816a2d46ab5c42bb6f993a3d828248f22c4bcac"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 193,
+    "expected_fingerprint": "26166135d6570779e8e7debb9231707846b19aec6ce235eb916b29250ca580be"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 194,
+    "expected_fingerprint": "050637d0dbf53fd9683fd21fb32ef0bf41182660d87f6c6738243f13472721ac"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 195,
+    "expected_fingerprint": "68d70f789a4bf1caf98af4968014bbb0c5d9cdf107b9b84bcf61d9f4d5859782"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 196,
+    "expected_fingerprint": "b9fad8c480a24be86862682b016f1b8e4d250a5043c849975b8922e47225a135"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 197,
+    "expected_fingerprint": "2d382cc7ab6fc758f481bbc653ccc4d1e53042c00ec8a75693380b091f19f3ea"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 198,
+    "expected_fingerprint": "7b61f326005a343fb3754d0367a3639a2c97000ffbb70d97f9fdd2733a34fadf"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 199,
+    "expected_fingerprint": "4f7f24dc73782aed66f6f7009f4283fc64f771cf486e8da6f9071a418fb30d43"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 200,
+    "expected_fingerprint": "b0bb0554fd7ee412d307c37ef38f70ff848bb8f12cfb71b502c47a4e316ce215"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 201,
+    "expected_fingerprint": "74d9cc509bd670573d478c79186ac4f866af2a35464727aa42ce38dcaa21e6f5"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 202,
+    "expected_fingerprint": "3bc90170e875f7eb36973ceeacd5853bde1eb47ff75400969cde983a2e30b62e"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 203,
+    "expected_fingerprint": "f03c2b2c92f06aec3db9f362840cf04509e17560189a76cca90f8040bd16fdae"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 204,
+    "expected_fingerprint": "ee10750bba48fb83c997603f2e1b61e94c564caf24f1d051658d971125ea41f8"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 205,
+    "expected_fingerprint": "922026f57be94a40ef57a10e097c7e8a02eb89a69e3ea53ece650888d17324ff"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 206,
+    "expected_fingerprint": "f6f17142cb4e9b144f11e54c1f2d0b38787b77ea2927e96b8e7bbe8da1b33590"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 207,
+    "expected_fingerprint": "179d1df186ff1f20e256c7e80e10e12ccfd94f59b2205c16e13fcb885c9cb619"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 208,
+    "expected_fingerprint": "e5e2c9d2ae9fb86fc03928e540759733e7292f395bdb33763b2c7201c97b3db3"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 209,
+    "expected_fingerprint": "c9dd130545c3d54d556ef2c9f80fac1ae843fac5bb61fb69fc29f645d36986a2"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 210,
+    "expected_fingerprint": "22fde904ebfba3ddabb1b365e966187664e2a73baa434cbdff07388120f9d77b"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 211,
+    "expected_fingerprint": "158e18b5d76dda93adb8921def0a3088c6d831c8d146aa1b4e5bc2d3b9ebb4d3"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 212,
+    "expected_fingerprint": "9ce95f00d42479d8715db18f83f08f74651488e63cd901fa90456affba58ee2a"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 213,
+    "expected_fingerprint": "0ce10f19944b1b2a3057ab5b216e29a0436ae9c875c6bfd3ab28280327d67849"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 214,
+    "expected_fingerprint": "463b5460aacb4198083796fbcc1913e15981405cac1e240f6d33e56ad2e1a1ae"
+  },
+  {
+    "campaign": "v6_A_finer_01",
+    "job": 215,
+    "expected_fingerprint": "68853166f2ebd885eb5eed276d828c1327b88b6c4dbf71a28ad6f3bd61d5ac86"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 0,
+    "expected_fingerprint": "456c38d257e9e32004ccccd9262cb826f531f68a85b8ac05885845102aeda56b"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 1,
+    "expected_fingerprint": "276c82c8e44fa360791b0d7c656d8bc7a043d89b6e7a4c2f655b3ecfb478b91d"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 2,
+    "expected_fingerprint": "d19c8fb3ad2d4613dbac4adf483bc3be72155322a794f7be3783d2f4a9296cf2"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 3,
+    "expected_fingerprint": "1166fa1fbdd4c713b26383ea6cb3591283bc820046f5bafec11174a9c1d241ea"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 4,
+    "expected_fingerprint": "2798609390906bfafb14f4c254d2ba5da0c8b71a54ab0d142e0d2be9a2b71b16"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 5,
+    "expected_fingerprint": "9e497c4d081aa54df90543bf5ce0c7fa8a4d5d7d22a28b1ab7b699f3218997f6"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 6,
+    "expected_fingerprint": "34e5645c5c22f0a4e1991444234d14443bfe847a3e38993f50304403def2cb9a"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 7,
+    "expected_fingerprint": "f75cf4cf3322c9c198c92e521c8c7e5125451930eee1736dd21b2bd780404a1e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 8,
+    "expected_fingerprint": "9cef4600f5c9090d315bad557e26fa67f038fb0eb7c05b1d77549fe147c2ac8b"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 9,
+    "expected_fingerprint": "1b7a3e4be3ea551571b95c10d1b8778e226685f3c8d23669dc7db4ca7bcff550"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 10,
+    "expected_fingerprint": "a81912ee628b04a681ec26913598cc7bb299000ec6ad2aef650f9497319ae300"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 11,
+    "expected_fingerprint": "d9d7c30c5c45b3d24648b89b8456f6d2d56afe6932772053c345f342ca94c5c4"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 12,
+    "expected_fingerprint": "9a5d0cc3a0c12fbd1a7abc6160ac370d2f601fca2bc1d56edb6e0e9b2c3adfd6"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 13,
+    "expected_fingerprint": "8e76dce356757f8ed1f2ed0065bfc9b0577749c55f89143be0c6acf4375f78fe"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 14,
+    "expected_fingerprint": "b79117ee52f47637a1d61f532a8c8ce4cfada46be22028365e5490796270f6f9"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 15,
+    "expected_fingerprint": "57319ba5d5b7ab8ff47ede67495b90f0bdcdab35474fc45042db4e47af003328"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 16,
+    "expected_fingerprint": "1ce823c1206b05cec0428105537c5dee178521b3a4d2a3e49d8a6c6ef1954dfa"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 17,
+    "expected_fingerprint": "5946080a29c0a5d3fb6fd02642b99ef9efc7b204f7a704348afbbe006d00d16e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 18,
+    "expected_fingerprint": "29199dca3569538657afe9d90c3649d168554e0bc875e407657872b4b1547772"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 19,
+    "expected_fingerprint": "fef15a1e3a39b5f56af8d797d71497a1bb7f48fb4a7348a4ed11be8fd215802b"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 20,
+    "expected_fingerprint": "e42b2a4888c40d57e34b3bbc3d4414da62bcbf9f2b6ac6da422c47fa07eeaf38"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 21,
+    "expected_fingerprint": "e574ad3c8c1607464531b05a97fbe41d09356cda6cdf6c44cc1648d9520b2109"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 22,
+    "expected_fingerprint": "bd44e6308bf11f12621d9d3a1cef842af1be11b075e2cb0bcc028cac310aece3"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 23,
+    "expected_fingerprint": "ec358847f3a05fb4d1fd54a53e28ff6da2d9f35294ee999718423162398c0686"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 24,
+    "expected_fingerprint": "534298db3e6c625841b12d87e48e304353b031ecbaf6d5a35f2158d4910ddbc8"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 25,
+    "expected_fingerprint": "93ac8f08ef3ef8689494bc8c758a26f9f0997a599fa0ebfd0f7333e12b9bcfc1"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 26,
+    "expected_fingerprint": "19494871b758931d49dd8af45b02fdea6dffd285423853125cb5c80e08bc97d1"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 27,
+    "expected_fingerprint": "8ef6e188353516619dcccf51262492922498369037d6d3e09a3d5ae82965cf6c"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 28,
+    "expected_fingerprint": "54eda54346527d97e6795f5880706d01e4552c13fa4ae04c480a80c3f081c2cb"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 29,
+    "expected_fingerprint": "398e3760d00c0064612ae60cb2ad405b4988ddc07ede3bd4db94aa2b8f508e89"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 30,
+    "expected_fingerprint": "d214610f04fd71810aa487e5e8af56071813564446eae4dee892810722433d22"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 31,
+    "expected_fingerprint": "57783aa0624c048bc455db69fbcb36bcf1e05ecf09aab81b53f96f9441bf640e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 32,
+    "expected_fingerprint": "80ba77f45075da4463f140b3b85cf4bece799ee8a7b72793222199bb9a189ea9"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 33,
+    "expected_fingerprint": "dd842fee5c8819970893c542dd0b175c5a3edb1a307001e81efeedc974aca563"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 34,
+    "expected_fingerprint": "31457e615d545499a88b965c624ecddba71a1ed094c2cca87a8b40ca7720b118"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 35,
+    "expected_fingerprint": "a214974ffee89b7d6bf292d650b50412ef268462592069852130f02a52a9df12"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 36,
+    "expected_fingerprint": "40e304fc021cb8f199d2d0ced750f2cbd5df3c1fb7e8f2713a1fd4acdfc9f607"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 37,
+    "expected_fingerprint": "9ec628d0f02274c4187b6c73761a7d89102808fdb6a038eed7879af5063fed32"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 38,
+    "expected_fingerprint": "9722de5468f6c5c58debf87ae7880d28acfde75aab32fbdcfa8d13312e2d2197"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 39,
+    "expected_fingerprint": "ba80c045b1a8176bdb08959e3f8d1beaa46391d8ba646cf78c155463c3e54e05"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 40,
+    "expected_fingerprint": "1171446149afd405c13632dc5b2d0599675b84e7d38fe953efcdb8547dce82c1"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 41,
+    "expected_fingerprint": "f04ffa0496a5658611be41322d7b3ebdd2ac2f77a3a514348d4bca9818e9f209"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 42,
+    "expected_fingerprint": "7fb60d9e041fbd83372e60fb174277f4e615dbd409bde48c48700a4388856902"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 43,
+    "expected_fingerprint": "6d32b414d2ed177a46f03f3f9d24aefced834961d5e637db57ab579faf31ad3a"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 44,
+    "expected_fingerprint": "cd66567e3e4c70522deafdd20b122b878e533bd548508a13d1f6fd66da791e5c"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 45,
+    "expected_fingerprint": "ac076b04d52e0d2951b2dd8213b765504135bc53fbacedf9c36285e1a232a10e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 46,
+    "expected_fingerprint": "f76f2d06228c0962444c439e5807a7987878aeff05927ca9d73bb9ca6e83caea"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 47,
+    "expected_fingerprint": "6f2ef174662ff75a2c3b81d3810b6b402d399c4a2095952d911a3d36db43ff20"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 48,
+    "expected_fingerprint": "7b146348068d4e030a9c00bb321f957a15d8a39bba2e0eb2619779e5205ea70f"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 49,
+    "expected_fingerprint": "aaf5cadb9f8e0f712ca32a4ecd058a70b0380b3c062cbb74fb49f4165884bf6a"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 50,
+    "expected_fingerprint": "9ef48b503f0e5ff1d6aad17284272550c689d876d99fca41c49e2258c208152b"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 51,
+    "expected_fingerprint": "95eb1cf5e06496b97d017b765f526c9c12954504ba6b03c3a6743af2e2f6244f"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 52,
+    "expected_fingerprint": "81789ccb4ebcb356de48e3053ec443b47e1b205fb0ce3d59090feb7baaa237e8"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 53,
+    "expected_fingerprint": "8a2e448d50bf7ee47a8775afc25d4bf0f68feb7bf7ec68c06a744f9108e64b3b"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 54,
+    "expected_fingerprint": "4fd959ca59b24dbaf9bb11199f8d92d29552f6de92e2e8cf88c68b8c64b15c2a"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 55,
+    "expected_fingerprint": "880ede0f8d7bc420e37e8aa3758b56ea553850238d79e5135b5089923891b330"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 56,
+    "expected_fingerprint": "e766f1f1a0c052e65d54fd4fb2676e31b8b1874e1624dd29bd74c264941ba8ce"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 57,
+    "expected_fingerprint": "eb5d72ab288f68eff71dab64f8c27a92ad37af395bf6043fc6526190c3cc7357"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 58,
+    "expected_fingerprint": "966a2a5dc1cb88e92d57762f73b52bd385e5185e0a520b6e0fb412d6683de61d"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 59,
+    "expected_fingerprint": "acf9e384184d2697b1c4b674e24f4e677263ebf9f12070e1c62a50a1c80d459e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 60,
+    "expected_fingerprint": "457677312be11038def43782ca02e29e0ba022e744151f8aafbb9b5f4addcc3e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 61,
+    "expected_fingerprint": "b37bd1c296391a8e477a642d83a2935c0676007d76112b69b5c09a9eeee9ef77"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 62,
+    "expected_fingerprint": "52bbb1f397bacf31d58c2855d56082344dd778be908856a397a4b54583d4ee6e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 63,
+    "expected_fingerprint": "e933ecf5af25cabbdd0f1d6529584beed60c725a861cc7ea731a3ccc62ef1996"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 64,
+    "expected_fingerprint": "580a2cbcc0692004bb044a5f932b3b7789b60150e2d13c0c766583e497c00ecd"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 65,
+    "expected_fingerprint": "1ac844a4085721f0eb16479a38f5a39b5d1e2e9237bef064930a3b7f66f9dfac"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 66,
+    "expected_fingerprint": "6717f84382d8a571d0cf87db48527d827dffa2a625f60a158ddd64d463bcb4db"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 67,
+    "expected_fingerprint": "61c4c4bc9011e4fd5cd393961f1aa37fd1fac54ea165b052ab3a6d0a39989639"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 68,
+    "expected_fingerprint": "07155d66e3d3443918b4ad28051a268f1a20e36a842ce04b5f54cb10b6adc521"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 69,
+    "expected_fingerprint": "e64f8cb7b7aa1bc93154e0dbae47124ed500677e8ad0e17cbb7b7c0e5bbbe3b3"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 70,
+    "expected_fingerprint": "7457099d79d4bb93908ef0e884b37b158245a554b585712febaf0941e05aa605"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 71,
+    "expected_fingerprint": "236e741770292937c5ea7cfdc5e31c3272c91734908df150265b2c512ed3b14a"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 72,
+    "expected_fingerprint": "41357efae7811da24af742a7c73816e4c4e5ec98169fe09936e4bf78b551139f"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 73,
+    "expected_fingerprint": "2def58a029d77e5739f73be10102d62a58acef427cc2da7a5607821b7faa8d02"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 74,
+    "expected_fingerprint": "3cf4ba9a3a35097df15573d48d33163970d0b1768a3b834435049a57c269d0a7"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 75,
+    "expected_fingerprint": "b671d281d8da602046710c03b28917eb950ac5485e3f8981cb2b2db26eee6391"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 76,
+    "expected_fingerprint": "d0a0d6a2c083729ac9b3bf8246232f51b5981b52893331b800fcd39862f37504"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 77,
+    "expected_fingerprint": "fc9282f5544ecb5a6f60f62eb3f5d9497f00ac4e2999d4d32ae066f562750897"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 78,
+    "expected_fingerprint": "aec93af978c1569a934371409a25520b87d2f8056c2333ce6bb10a9527255529"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 79,
+    "expected_fingerprint": "f1ab562c00883528d641beb6bfefb110d13f3b97a1c020976eb964d102d09cce"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 80,
+    "expected_fingerprint": "68ff6a39b8dcb1e2d58a40ba0343351f8c39774fb860b787cd524ce347b21b3e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 81,
+    "expected_fingerprint": "b3a142301be5f6a4cf190c1ba5a22fc559a117863dc477e0e75adf619a78d4e8"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 82,
+    "expected_fingerprint": "e457325eb0fae9c993b0ff374cd19b5367431e80aac225d28deb4ce37bb9a393"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 83,
+    "expected_fingerprint": "ba95ab54da21f02c63c7bce49ac9e706de4cfaf3fba9f5ce07e90ad389e55f5a"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 84,
+    "expected_fingerprint": "9c97e0ec90aa73a3061038692950146f27851ddf528b58756fa167856e2c9446"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 85,
+    "expected_fingerprint": "82a6844b9c173181a7ac50cff1b4e0861dba528910583117d9ffad7c3460c194"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 86,
+    "expected_fingerprint": "aebb4b490833c518be0a8e7fb8cb41052114adafa57e51ff305af4f66c18fdf1"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 87,
+    "expected_fingerprint": "dad31b0bb34d2c46db210feb5b3c8de75f76ddc8fab7843edcbad66a7bbf4e97"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 88,
+    "expected_fingerprint": "c4239439bd08f16d7693d4fbcd715097fa5e960b160111ba1b325e37595ff667"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 89,
+    "expected_fingerprint": "666c8152f491722575853ae28549b25a414473890c7d224f91f9bee42ba6e040"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 90,
+    "expected_fingerprint": "2171e2a186184e3145c26ffa0dc93e9cf6b751ee1681434598bceddd1185cca0"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 91,
+    "expected_fingerprint": "3c64b0fbd327867c49751c3608d00bee4a1552242ced8c47f9c5fa42fbf7985c"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 92,
+    "expected_fingerprint": "d1eef972725f76d3db3a39d36ae5c7d7c380e9ce9ae3f18b4fdbe8d4243e6a12"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 93,
+    "expected_fingerprint": "93deca38fe14c14aad3777a926e075086e01ac8ed7246b42793e2f0fdcbdc4f7"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 94,
+    "expected_fingerprint": "e2772d899b8814fa5bf2afd03aafbf10c3fa00fa6490cd05aa3ba3cc4d4a3e9b"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 95,
+    "expected_fingerprint": "d7673e5286e981bc0c5d505f4edd571a6a0df24b48ac13cc0a898054c01863d4"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 96,
+    "expected_fingerprint": "841d34e4fc5b15bf3f911f12f426f3377b9669de68b0bb6806d38954aed599b4"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 97,
+    "expected_fingerprint": "d884eeb5e2638e9e6c2a8c7731d35c20b089863e986bc0c43dd2d259fb06259d"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 98,
+    "expected_fingerprint": "ddf3e90cb9d102ba83e8e8c0ce257bec75fbc58fe880ae6112c6dcf371b63cd2"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 99,
+    "expected_fingerprint": "2f9751637ec8d922048f23f6c3b2c69d8514a2736a535dec449ff304c286648a"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 100,
+    "expected_fingerprint": "89b9fd0023593671b6fcc3700c91b318eda81fb12117480d55b83d8a6f0c55dc"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 101,
+    "expected_fingerprint": "98ebe083c74aae0ff31566b478651a075d5e448baee9f4a09fcd245adc900bcb"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 102,
+    "expected_fingerprint": "52e45f411a887441034e9d60d8a9a9d339985251b3ae3a18502daf85289878d6"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 103,
+    "expected_fingerprint": "b0c498f32600417f33dfddab4f1dd879f2b085c2315d577f2f6cf5b5da036ee2"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 104,
+    "expected_fingerprint": "54097d4bf8c8de3d2083a3905bbc68b5f0c9e8d9fe773bb6274f3931f0b7d456"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 105,
+    "expected_fingerprint": "28aa827138fb8ddccfed172fe1fa29574dfa1f01cf0fd5a3e4e284181a584ac7"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 106,
+    "expected_fingerprint": "24abacfbc71b92105f9aa54577ede2c690f063f84c90df90e54d6f442c3b5bed"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 107,
+    "expected_fingerprint": "5e12cf0daf496128f426b09a60f936373977cbfced359f003240121327cc4e6d"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 108,
+    "expected_fingerprint": "9193299c69cdd10f8d11fe9af8addeba4c8569fc68e62f3027c8e7e2a08b2c1c"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 109,
+    "expected_fingerprint": "8c7670674fa237aba246343c1383ef6368384dff67bd555487796cf317ec1142"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 110,
+    "expected_fingerprint": "10dc291c09985c71ba2a16af477acd64b64931a0809ea9ebddc8fb6752cd6544"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 111,
+    "expected_fingerprint": "bce3a86dd8474bceb05913f58c7ede66ee1105577ac10717bdf90ff1be911753"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 112,
+    "expected_fingerprint": "cfca0ef12a97a8cd7cb47fb90950b3a5a14b792b914ae09b682f24c6fd04da5b"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 113,
+    "expected_fingerprint": "4c9c7bf93421e67ba745cdf7c6c1289800c1072f4f084345bc8bc6c6bf999abd"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 114,
+    "expected_fingerprint": "eeb492b476ab8d174bb7e04ea7a20dc5a3a635138153d69c9d936bbd75137814"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 115,
+    "expected_fingerprint": "6f45c1750e7e16ecba402026b1f9e40f191305b345e25d2ba39bdee860a67036"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 116,
+    "expected_fingerprint": "268d4a852078d8674d299557b52d0ecabfdb527ea2f0820b8acf2e502e120b72"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 117,
+    "expected_fingerprint": "d170ab3cf7cb3bdf41f3f87d1370a06d16cd87b4edaf5d27edac7467fede89a7"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 118,
+    "expected_fingerprint": "53e0538bcacd65d8074b6683baa4c82edf523d1677d0426dced4fba06a34f581"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 119,
+    "expected_fingerprint": "acf92b6b2451b1a35eb0cb3ecfb066050c788b7eb3d9b1e04b2f7f47e4ccb1ab"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 120,
+    "expected_fingerprint": "ad857abb2d6a351c8700b96ac628cd605ea5c0a356ccb726ec0493a06dd6fdbc"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 121,
+    "expected_fingerprint": "e34c65188948c3b3f3593b925596070458a6a21d4d99bf96018a7062c3b49ced"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 122,
+    "expected_fingerprint": "5303f1beb509bed00a7424663781ebc24726850782ff3867b8fc0adaa9def99f"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 123,
+    "expected_fingerprint": "ed8ae919495eea9eb7cbdadfba30920178cb5e2b872da0ef652b6847916adb84"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 124,
+    "expected_fingerprint": "5d40b084719455e008a3c33dae6a4b39d0b009ba0267f746c1a8566a41a62413"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 125,
+    "expected_fingerprint": "5e9793a4421029f2ac82e3746078beaeb0ae636b3d376d244ab39361a84d4942"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 126,
+    "expected_fingerprint": "06a8f0c6f1fedd22ac6e69948c4d965fa14759effd475e87e5d3b77aa168e14b"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 127,
+    "expected_fingerprint": "9e036bc5b4481286336923d179ad47d93acd694af73eab0bca1145ac0248425f"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 128,
+    "expected_fingerprint": "789f4ba93adf55f7e1a4c028afe527516a47095f09640ad0016aa20c71e2407f"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 129,
+    "expected_fingerprint": "fa9bc9f249fbdbd6e869c166dd4f66da07aa6ec85164624d1b40e245e7d8d613"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 130,
+    "expected_fingerprint": "e259ced9aa8717018da1d0f128623799f4e648f5177b4e4b4ce551e77f6a670e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 131,
+    "expected_fingerprint": "2e47245734d0b1c45861d28d592472ae2071c6557b5d000c22e0f61661b96c29"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 132,
+    "expected_fingerprint": "a56fec93c4ce3ea4c8005a18f226cdf0826add53769ed483a84115f8dce6c75e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 133,
+    "expected_fingerprint": "8f4cd34774e07f9786664b728b23f373092d0a6dd83dcba47faf8e8fa3fd1974"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 134,
+    "expected_fingerprint": "fb1b9a89bf2756bc74493d7d6f892a98173eb5f598a47bd4561eb288b772378f"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 135,
+    "expected_fingerprint": "128c3fccc98f4df17fc418c60e1a8a7a2c557b30d116c605c1adccb06914424f"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 136,
+    "expected_fingerprint": "1c98cca0ab6a829d929ecbd2a031192455ba0ab29ab03782641b8dfcb01e2f3d"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 137,
+    "expected_fingerprint": "b40e12fc24b5d706cf657df9bc55da89e4111f896b06d6dfdd074e0e95b0312b"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 138,
+    "expected_fingerprint": "4c60a5cfa77aed8eae582813e762153350b378740a987849caa5b5d73380a4c6"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 139,
+    "expected_fingerprint": "2acb7fbacb571c6c6507f31aac508cfe2e79b4faa8eff979125a70ad5e26c803"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 140,
+    "expected_fingerprint": "aa78d7cc7f316f83b82043580c67d131ff3b7f5b955dc473d491375ce2f70fd5"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 141,
+    "expected_fingerprint": "0251cd9c4ebe66102b98eb3b717731111e5bbacb246043b13bf867e47aa2d0d7"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 142,
+    "expected_fingerprint": "e5c412da865117553695d402fa356a2889c8f27f7dacc6b9367ccca3c72bd2da"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 143,
+    "expected_fingerprint": "889b385e2ae7216632a8396f0bc49462118cf384c6c6275b3ef22f2e9a9467b7"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 144,
+    "expected_fingerprint": "ecfe29d37d414a2901b8dbbe1bb2bf62dafb5683d7f778913b426b51a64ec068"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 145,
+    "expected_fingerprint": "110fb6a8c0b23fc8dd6e378a20897c558200e9ea6d50c8da9204f52d2f24c538"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 146,
+    "expected_fingerprint": "62177f71c168582a403207474a2dbafd35978518e9979fa3b30f89ff284e6a9f"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 147,
+    "expected_fingerprint": "c593d7c38c842955bee79ae6ae15701b8999394b365eec8b018c284e6dd7b899"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 148,
+    "expected_fingerprint": "07e46fbb781f15c1e86e9a9c3fc3d7685495d56eca5524d3233719cb8cb6ff99"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 149,
+    "expected_fingerprint": "f44a96e30b09999c2c9c6639d170fd0b120a3366c4efb17fdeac4fd38f02d609"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 150,
+    "expected_fingerprint": "e13a0fa179a62bac7c2a2e3f1e916b108297786a0111f771ac5da7249125d84d"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 151,
+    "expected_fingerprint": "f04b68b128438751a5f369936bd49ced9a7fd9dca4f5f8d38db0e6c8f7aa7e04"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 152,
+    "expected_fingerprint": "ee9302f7927b5829bc116b41a1efbd01be9cdb178a5a569a5c785cc5c8595f11"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 153,
+    "expected_fingerprint": "2b145a6cd28c93cb9eec7b57bb899e2fe791d72aea173b2b36ee6cee5e93d87b"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 154,
+    "expected_fingerprint": "924ff3bb8707e173d1c903b3efc9bb96fde05e09f1c825cf96acccf0818cc1a0"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 155,
+    "expected_fingerprint": "f8f705ebd7dc979cc7b384a17dacaf6476ef01cc3af73eb0f1a90b86bb7a3035"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 156,
+    "expected_fingerprint": "4ee0471a8b8a2b3ecfd5eff21afdae1f093ad081d568f28a34db40cdb0539bed"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 157,
+    "expected_fingerprint": "365e139a369c4eded2210e1de7c94ea7f7ae8917afea3d30b982e315c32715c9"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 158,
+    "expected_fingerprint": "a25994793aa9c31933694c438e45e4985e546fd7d74b4dfc2b9a2adf7442813a"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 159,
+    "expected_fingerprint": "d9588473daaac460f671aeb294dde47f42ea44e61d4f718d92e40901bfbeca6a"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 160,
+    "expected_fingerprint": "82b7ac69e02e855068cf6c4e263e66d5d1d9a9946ae0397dc24d020c0dc8a667"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 161,
+    "expected_fingerprint": "8db6d8c156de8d33006b050f329fe23dbc7295b6b98b6c3fbf482bf4e9292464"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 162,
+    "expected_fingerprint": "c388686066c56f3ca2f23f2660f43a54a2e8cec92dce00b88e7e5968291dfcaa"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 163,
+    "expected_fingerprint": "f997824c8fb767f48e8f8f606a21ef40e52341d4e255ec9cf0fea1c838222238"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 164,
+    "expected_fingerprint": "10a24215785bc2d9584cf7a4737a7c9e1e9240d5f5472ba7e90df80566578dab"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 165,
+    "expected_fingerprint": "04f0425723424c551c6d83b65bd7eb17cb118bae7b38ae85a578450ae79c6f43"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 166,
+    "expected_fingerprint": "19b6779a82e6b34882d281ff4676e727b91df4386cb8c59c177f3997600e9adb"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 167,
+    "expected_fingerprint": "e86d59a458bc93cfc6e95f41ad5b41fc83a5264dde8b48b80332efa2aba2d966"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 168,
+    "expected_fingerprint": "6d4faf3c4c80c075febf0a139dfa6cb8d4d20e81921db7613ca06155b1367d25"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 169,
+    "expected_fingerprint": "f313ec5c58bde69cb1672ef737bf447562b08a44dcb0e73102bb8576417ffb05"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 170,
+    "expected_fingerprint": "a3c454af45ce06cf8dc52ca67f5b367fee50312515f9ff32a0d00d7cb1393cc8"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 171,
+    "expected_fingerprint": "7bd2f3c54ad0c15a6c744d56da1d782c060b6f254c90bf3336e95d9a54e6a331"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 172,
+    "expected_fingerprint": "15f80e45b3be3145773743e7b07678cd9f565a1bedc7151edf8322a0e8412945"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 173,
+    "expected_fingerprint": "4b1a61dfec72771357c1ac476160f8a8af7844538aff59436d1c5baebeecf1de"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 174,
+    "expected_fingerprint": "2a153d92679ecae94b513628a04ba24a8e3e7fd7cd833b9a28adba40dc169e92"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 175,
+    "expected_fingerprint": "02c0f2faf8d84acc14d2e47e034a8aacaf0e50b9340a68c67d69aea50f699410"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 176,
+    "expected_fingerprint": "197503588db244cbf9e720d2195f3a0514af86f3ded08f4c4efa8378f7bd8427"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 177,
+    "expected_fingerprint": "c823ef9e4e4e73e654cd43c1e701d4ccb021ac5c6269dc4282c0644156764a59"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 178,
+    "expected_fingerprint": "f766f735535d38890953e91e51db353638096ef072ab57b32b21cfda4c01ff99"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 179,
+    "expected_fingerprint": "2275d633a7325944ddcededb441fd1756422cd9c5dbb37fb4d39adac670c11ec"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 180,
+    "expected_fingerprint": "fe2ba755fedad985a682ae5289a648277ba8c5f50ddae644c8ee5c7d838a52cf"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 181,
+    "expected_fingerprint": "24e859332e0d64ec0fef1b9aa64cc4cf40f98faaa517f82aace0f6a39aa5ca71"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 182,
+    "expected_fingerprint": "5c4e0e695b3692a558ff50125ce53df25ff9a25bbc45f4d7c5b6533b6b308d04"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 183,
+    "expected_fingerprint": "4a273d7a38d2bc2d8a2ee1bb56d852f866a19c0e381afba4f55976015e1a98e7"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 184,
+    "expected_fingerprint": "1992234be597d4ec0613d59c0fbf63b3e4325298e8e6033078b0cbb5863540f4"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 185,
+    "expected_fingerprint": "5dc802eb176c084877fe5042e24f7229f9c9da610bf6814e38e18b60e8684417"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 186,
+    "expected_fingerprint": "5ff1da960c6bad662fb21f2285215f1db0ba1ede91b45cda6c39618a6e95d470"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 187,
+    "expected_fingerprint": "9d4736f114cdcfd4c544bac86c9718674cf5cfd0f569028a53a1df3c133144a0"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 188,
+    "expected_fingerprint": "3ef2797c900d2855e9d2b8fea3a68d783ef7e545c52e4f653a2f5fe52b173b08"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 189,
+    "expected_fingerprint": "fb5e3eef31239945b0ddcb3b31115bb0cc8cab6b1792c4769b37dbf254c7a042"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 190,
+    "expected_fingerprint": "fca69b6efc86bd4f94dd7a43f2e2c24ed1fe587acd14a3c110f1e4f40ae90362"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 191,
+    "expected_fingerprint": "74a47682d4d982d160b84618f25d1b7549577dddb4479451b9bb35bbe9582ea7"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 192,
+    "expected_fingerprint": "d282a9603f162f040ab1ecc2d87c76a8447260fb8b390fd80ee779c0151bb313"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 193,
+    "expected_fingerprint": "39751fa244baf12d5d9329570875732e2dc63a68ade0a4d96bf6dce1d97a1e54"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 194,
+    "expected_fingerprint": "37a78323556be768c436031b1427882f35f55b6220d669882d2179c0e37a38f3"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 195,
+    "expected_fingerprint": "84ff74c24f85fa931c6fffc640e6e819edf6d0bcc9da0743ee34c12f00da7563"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 196,
+    "expected_fingerprint": "37413315908fa12ee76e6f10bf3aff7814908603672d5553a419028d50be4191"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 197,
+    "expected_fingerprint": "8f8aa2f8242f0e686541fcc21bdb8431c22b2922553fa70a088b239d4a6b87e7"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 198,
+    "expected_fingerprint": "587793303badab8405daf21d9d62b4c185cef460b860f180c49a1360fe58afad"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 199,
+    "expected_fingerprint": "1f581a9c2ff8b2833094ad5495aea55592b6127abba0cfb555e07bfd867fb65e"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 200,
+    "expected_fingerprint": "ecc84318c8677a5d6c87d787cc0fbeb5c587ee8fdc0d43dfc4a38ffd0ff4b5c1"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 201,
+    "expected_fingerprint": "57aa2aa4474ead9c51e91d714513125dba50bca4966b70d31498e5ea46408baf"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 202,
+    "expected_fingerprint": "461ac9040dce0e7a772351e5355a1bcc0bbe811d6a2ddc72061b79e1feb47564"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 203,
+    "expected_fingerprint": "5362c2adb75baaa6d03b9526c9ea6c49b844996765141d95279ecbefc4a0d71c"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 204,
+    "expected_fingerprint": "7b40fdc3f5d2d48e0dd5b154c31798c76b149654f4d79eb6c175c67ecf96a855"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 205,
+    "expected_fingerprint": "7bdc0227ccc078a625b9c54b59987fa92a4322f6fbb27655a85c6085a0c8b588"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 206,
+    "expected_fingerprint": "190ddf688a38af5397ed46e9acb2d17476171bf659f897a224af672e90209c7d"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 207,
+    "expected_fingerprint": "2cd7471c4b6265cb7cbdba4299eeb45bed26320e2488ab341b37df9ce6c92532"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 208,
+    "expected_fingerprint": "2a5c2a83280781f13d3eaa1d54ac0ff7e7cb8137b5873b8bed45756561c89aec"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 209,
+    "expected_fingerprint": "3f89b2ae5915f4d02503ba4aea6871a1af4f23b49a3b30da2a4f564562760db7"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 210,
+    "expected_fingerprint": "f2e5385931d28bd0009829a12843426bd4001968028a48e4b8f2b5540227fc40"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 211,
+    "expected_fingerprint": "7f0e1ed1b97605e5b62579af9e028ada5a9ee1f1c24953272ffde11f11930ed9"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 212,
+    "expected_fingerprint": "7f4202c482956387b312f81681f25bc4639bd652ca9052ca7e1c86810a4f158f"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 213,
+    "expected_fingerprint": "0e8f38cc5d8fa49f4ff8e850b34446cec9237caa08dc5c2c65dc888cac067afb"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 214,
+    "expected_fingerprint": "6d372ba4a8a039c86716bb2082a77466c4652b5fc7a696278feeb9a83a32742d"
+  },
+  {
+    "campaign": "v6_A_pilot_01",
+    "job": 215,
+    "expected_fingerprint": "cfb61033cb1d692986958979c4326d03318b5aed10211b8fae15be980b26648d"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 0,
+    "expected_fingerprint": "d8ea37d47801f4821f206ec55f5f2ef0d6b76610067a7a082a2894b5575ae2f8"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 1,
+    "expected_fingerprint": "27895133288b4e99a5c965809ec89d487afae54f26918a1a4c697fd4e03f1075"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 2,
+    "expected_fingerprint": "a26e8e1fee20768afe718475fc65de81a776b68322e783194976573006ee97cb"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 3,
+    "expected_fingerprint": "933bf8ffd24891a809008a68a495ff2f420191d5d1ff9868c51095284d50b8db"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 4,
+    "expected_fingerprint": "2f3dbb6e1c0107d7ce7a2a03729fddeaeac69d5d65b1d86ec8629e1eba1c0cf1"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 5,
+    "expected_fingerprint": "5db6f88498a249a67f70e26e4674dc8d9e489b49634543fb2a62f0615da7397f"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 6,
+    "expected_fingerprint": "471ad021e9f529da0b39ae17a75f4df5662c99d7c76e241f3de3286cf1521da1"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 7,
+    "expected_fingerprint": "9fa4ac74756177bad56799d94a289c45b50efedbb39634a84da6338490bcb5f8"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 8,
+    "expected_fingerprint": "cf289a8c333405e7c1030951abf06b08a6507d0e1607125f1ee3e7187bcc752e"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 9,
+    "expected_fingerprint": "2807bd336acc13e75cff3f2ddd25c6f3277ecfa58f27ccdbd7fb1aed71dca5ca"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 10,
+    "expected_fingerprint": "1ff75f949eb5d66cac3f817ab4800347a26111706af19b46f57a0e1fb70e576d"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 11,
+    "expected_fingerprint": "05da35b79c1994ee70b99f996bf74c5ee110ece7de518e236bbe774a2b57039b"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 12,
+    "expected_fingerprint": "3cde89cedf9aea91a79fe860db6946addb745bccf50b86b3e08e4a04f2cffa55"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 13,
+    "expected_fingerprint": "1c64e0101ad9cdb7473d4581ee5e942e45d8ede4d17d374f102c27ce0c430581"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 14,
+    "expected_fingerprint": "8093b7070ea687382cd22bd05c52fad86ef218a2d738ce50feeb15460ff8551b"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 15,
+    "expected_fingerprint": "b35630f21a2cbbfd4f29002fcfcb849a8993c78d3d121cfb98cdb42d07e0c2ee"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 16,
+    "expected_fingerprint": "4643d7108d79ab950fb2289d4cf5c9b3a5d753d96c2da85b547ad31e7c95a077"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 17,
+    "expected_fingerprint": "2e43c36ede831c78da843cb994c75b4b72f2df9872ec22777ff27a944412434c"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 18,
+    "expected_fingerprint": "b29f656eeccc372d23e088f598f5ddd1f5cdbeaac98f0dd9b034c47839b34db3"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 19,
+    "expected_fingerprint": "ccf79c69f4692148660ee9832422e23cf07df3d9e399a8997ef8090b9ccdff93"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 20,
+    "expected_fingerprint": "8464ae3bc3dec687327ad84ba21ac7094af40bf1773b1cbb09bfb31c236d4236"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 21,
+    "expected_fingerprint": "89709830a2ae11c8419bcbb1f8129f1cc407ce84eb70a840d8024cc7f89e5a26"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 22,
+    "expected_fingerprint": "09bd3186b8e9199c83e94bba71570112cc754bbc0c8579c3c53c21ef4264d7d7"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 23,
+    "expected_fingerprint": "2ff4d34039ed8325560ac33eca5e2bd037ddecceeb83beba1e22d0c2707922d3"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 24,
+    "expected_fingerprint": "704db5eac03aefe9f03ddf52be6e7cbb192ecce6b4c49377b6a3f67ec729bc55"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 25,
+    "expected_fingerprint": "2616c68befaa270753b03cd8812c0fb6f45a5880ca28bbdd8027a875bcf5365e"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 26,
+    "expected_fingerprint": "36e9a6e785098c4f0e6b8931c804efee44e5b80419e3db842c523d92765a56c3"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 27,
+    "expected_fingerprint": "10e88d54b10c700f78bc24bc42a135e05196cffecc0ddb8aaf97a47c6b7e7ada"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 28,
+    "expected_fingerprint": "bf71a6e51a4ec7ee3b867a9c4b50a19c6903b10cf08157af62b38e152988baca"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 29,
+    "expected_fingerprint": "c71cee2fa6e2d51a22469977b9546b4f20c3c78ef67187f12a1483799d2f402c"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 30,
+    "expected_fingerprint": "b59190256ea13731a95f287566ceb6376facc947238d7d5be0da8fb41c04df5f"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 31,
+    "expected_fingerprint": "8e83d36926a059829993666071ef6db16a851e1656102cf010e8a8576b63bfc5"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 32,
+    "expected_fingerprint": "42224cc88e6f9fc51fe9140adfc88dba12821976b01b3018a40c6d927a675d1c"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 33,
+    "expected_fingerprint": "e3eef95d42e3f75da5be7880661c5909787b3bad897679c6612de2103bd52179"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 34,
+    "expected_fingerprint": "ce78cde63b39a7fbf0763cb295712ca71c8a107549c9d2c686521ef7b7ab6458"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 35,
+    "expected_fingerprint": "03b15d8054732b659937b3e8dc864ee2ee351bf5e5bf0b0bf98033949f9adacd"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 36,
+    "expected_fingerprint": "f6540b4627d16288903b94a60b580c62fbdbaa70b8140afec85d1f67d54858c8"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 37,
+    "expected_fingerprint": "3e4c3fc1754930f4d499531d67916362839dfd0346e12c8ca86898280b3ccb7a"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 38,
+    "expected_fingerprint": "ff19a81260541b2b7578aff97910580cf28d4359ce07902ef00cf45973827009"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 39,
+    "expected_fingerprint": "c121f8059c924b8e0b2bcf0c03c24967ad0943833c0ed0d62d6744eb80dbf6f3"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 40,
+    "expected_fingerprint": "485e83b57fda9b0e8e7fa73accb061a961d3e1027d5b64e89f9dc8c58c275192"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 41,
+    "expected_fingerprint": "003c641c4b66a77e454e67e8ecd3f6f1d5fc0337b95614ad189419ea745185a5"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 42,
+    "expected_fingerprint": "ded161c85b41e2281c66cb2c8ebda67330f849f800c6e268db66173923a4de2a"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 43,
+    "expected_fingerprint": "1fd2bf4b24ec2ddfae64f4f0358c56ee7c55ea99bb91cdf65ac11e1b0741eaea"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 44,
+    "expected_fingerprint": "5873c0d83fb9a98efb96408d5283f41a06015f2f424d98b165de36fa4afc135f"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 45,
+    "expected_fingerprint": "7181b6f1f63003dc2244cd627e85fba78835fc1e8fcdb41c0cd00d17d63eae5b"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 46,
+    "expected_fingerprint": "cc903e66b86fd8c3e58d50673c47bfd2df733431b87b76ff85cc6d03bccf7f1c"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 47,
+    "expected_fingerprint": "886bfc39b3c90b9dd962fdce71a330218b32e20c2531504d69d6dc0d3a35f33f"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 48,
+    "expected_fingerprint": "e8e2de9174f1d422ec6fea5dbd30507fffaac67a8181b9bd5bc9972e692ca30c"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 49,
+    "expected_fingerprint": "52f3934c23cf9f1fd80f3976990f8b2eb096989e8b9b3359eb9db8b18fe04461"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 50,
+    "expected_fingerprint": "2b9ca0bd0196eb7d15139096334c61472e554b26b52ee4fc19dea7715155a5e7"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 51,
+    "expected_fingerprint": "7a93588ea92dd3bdbbcb1040a721a406a684fe09e62afb57301e8b226f0258e0"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 52,
+    "expected_fingerprint": "4c6a335249c4e4b38e2b31109b0db0c5f4274354b42f56777eb8df91c76a9b92"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 53,
+    "expected_fingerprint": "1ccd719b26cd37229a70e5061e2b46d6af9496c53d3f563ee580f0fd51a600fb"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 54,
+    "expected_fingerprint": "703897a9e71b7215a49dcc022ee97e2cbf8fcb5d890d7999d6f7a96ebaf5c34a"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 55,
+    "expected_fingerprint": "98b06adeafba304cbddcbeb2bfd2528382cd771c702360681b701a0957bedb16"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 56,
+    "expected_fingerprint": "64d3d2ce43c8df5c61056e129ba4b04e952ea03e37879b36f0b6f5464d9d546b"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 57,
+    "expected_fingerprint": "bfdd962e439d673ef006fa76220bc818286328fb58e77fb9735c88b3ba1b1ea0"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 58,
+    "expected_fingerprint": "f17d1faecd39a9bcaa58003b5ffde61006216c7a8f4f71f4a27b803e8ca9b66f"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 59,
+    "expected_fingerprint": "d439fe8f9588d679cc2f818d9c6178e6481d8ee3aa128761a1d64596e9eac035"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 60,
+    "expected_fingerprint": "e46a701f4eab97f24fee54000969ed864ec1a514216f06824dc8e26e1ff06dd0"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 61,
+    "expected_fingerprint": "fd1d4cfe82f6e1b8135b59396d499b4dc76f8bfcf176cf7747974f9b742ee6c3"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 62,
+    "expected_fingerprint": "54af1faca33b1e58264d53868cc7a129a58500b54391a17873fd5e2153045e29"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 63,
+    "expected_fingerprint": "010a2742726720f9e3d03bd8dff40b82b91be847f753d3cdcbd7e2b5d2673766"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 64,
+    "expected_fingerprint": "3e4f19facb35e1ca4eafffc22c001a31da7ca0e0b916cafa36ab9722ef72fb8d"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 65,
+    "expected_fingerprint": "b404fa66e63f0ac8afc1b880ab3a9990012531ee8e29b5a79ae0627a828e9fcd"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 66,
+    "expected_fingerprint": "476961a8ca77f5c3839f5378ad0cb921f81371fa17859e27604f49edd2ee0004"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 67,
+    "expected_fingerprint": "62cd376dd2cb21cab596fe8dfd96d61a9c72fde79cab1bb0e68ae70856bf1a1e"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 68,
+    "expected_fingerprint": "bf08a968858738237ba24d4d25e4fb062bc54fdb7c42ec11c22da38e994766a3"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 69,
+    "expected_fingerprint": "6403e2878eef1818358123d2eecd502f2da4f10ea866e168e54261c343ce29d5"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 70,
+    "expected_fingerprint": "2022bfc7b173adfdf31287960f91554dd3a00d2db730dd7bf16352a047e37d0e"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 71,
+    "expected_fingerprint": "f4e5cf9de456bd7e8a8a16b0715d50c3f4b7f8671bb200c9e996406d6f388f84"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 72,
+    "expected_fingerprint": "446783dd3f4844452af909846fbbec6caccc113b7c37061dc1065a1a573fe6c7"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 73,
+    "expected_fingerprint": "9c8356bec7c7a0262884d66784fe3b745895bc0f85f79bb92d2a77179dd29b49"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 74,
+    "expected_fingerprint": "0daaa3843f4e4bffed79d40d9d8ccc55c0fe2c1acae679a6cc8e63132266dc6f"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 75,
+    "expected_fingerprint": "34d816b68bf761eded03735829bc02d1f21762e91ccf60a014d7031036e4e792"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 76,
+    "expected_fingerprint": "cb9ed2ee6f3d60e59e524657ac4d2f3c48ea99460bc0f069e72b807c0fafd3d1"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 77,
+    "expected_fingerprint": "c56165c220610796c830bff9c1350eed3193a24b311e55e682153796e3441c52"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 78,
+    "expected_fingerprint": "4be73275cbb791dd696ccda75e25e2b8fa82256923a0c1fbbe40ecbfae770843"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 79,
+    "expected_fingerprint": "a03256e1b1dfe510b7fd653fa98d2743453e58d96e71c26b9e2c5cf5c593e7c0"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 80,
+    "expected_fingerprint": "eb0506e8267230c1e46411531b8765c3836128c48c11f5e8387cf46b6e9eb169"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 81,
+    "expected_fingerprint": "eb160ae42aeaaf71deaba1e67fbba9b960ef7ce4bf9be3451764eb14f52cddc6"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 82,
+    "expected_fingerprint": "5544a32ce8a96ee6a0186698bb52c7ecf4156aa0935ecc8517a767f73ec03162"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 83,
+    "expected_fingerprint": "280ab0a92b652ce94e1b1ff30081c34a22824d1da2b38cf93ebc50bdb93fcae9"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 84,
+    "expected_fingerprint": "e2812af4ae23933451378ea3972ee13d893f8f423e4636808437e5492cfd1290"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 85,
+    "expected_fingerprint": "a3f235e843d5b6b3fc9597bbdb4c3ee635b0244dcf8b7a052c944cc163dd66e0"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 86,
+    "expected_fingerprint": "7dfbaa264ce72b72953d9ae2faea3a2e3cbdb95956fd786433f43790fdd56c53"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 87,
+    "expected_fingerprint": "00aa0f221da4930fc8956468dd245e056b5525a3957f2af1983029f344e2fd3d"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 88,
+    "expected_fingerprint": "42533e5a5ce31ce5f38b3b00b212fa82ddc864f6749455915fa4cc4e2d4c778e"
+  },
+  {
+    "campaign": "v6_B_pilot_01",
+    "job": 89,
+    "expected_fingerprint": "fcf1ca7ec6d961733e2f452e8748bbe8bd25b4f8e71454cec06e96789188b9d9"
+  }
+]
